@@ -1,0 +1,342 @@
+{
+ "pnDesignArchivedTau": {
+  "band": [
+   76.85,
+   76.95
+  ],
+  "notebook": "06_design",
+  "text": "76.9",
+  "value": 76.91985110237273,
+  "what": "archived prescribed CO* relaxation time (s), frozen/refit_v2_truth_preview.json"
+ },
+ "pnDesignFrontDiagCommonMax": {
+  "band": [
+   14.55,
+   14.65
+  ],
+  "notebook": "06_design",
+  "text": "14.6",
+  "value": 14.558771089251922,
+  "what": "9-v-9 R2 diagonal gain, common sigma 0.005, maximum"
+ },
+ "pnDesignFrontDiagCommonMin": {
+  "band": [
+   3.945,
+   3.955
+  ],
+  "notebook": "06_design",
+  "text": "3.95",
+  "value": 3.9548955986825667,
+  "what": "9-v-9 R2 diagonal gain, common sigma 0.005, minimum"
+ },
+ "pnDesignFrontDiagLawMax": {
+  "band": [
+   6.765,
+   6.775
+  ],
+  "notebook": "06_design",
+  "text": "6.77",
+  "value": 6.769769936406556,
+  "what": "9-v-9 R2 diagonal gain, GC law, maximum"
+ },
+ "pnDesignFrontDiagLawMin": {
+  "band": [
+   3.475,
+   3.485
+  ],
+  "notebook": "06_design",
+  "text": "3.48",
+  "value": 3.477556524132861,
+  "what": "9-v-9 R2 diagonal gain, GC law, minimum"
+ },
+ "pnDesignFrontProjLawFull": {
+  "band": [
+   42.35,
+   42.45
+  ],
+  "notebook": "06_design",
+  "text": "42.4",
+  "value": 42.3583127140979,
+  "what": "R3-projected R2 gain, all ten front loadings, GC law"
+ },
+ "pnDesignFrontProjLawMin": {
+  "band": [
+   11.25,
+   11.35
+  ],
+  "notebook": "06_design",
+  "text": "11.3",
+  "value": 11.255329161440509,
+  "what": "R3-projected R2 gain, nine-point subsets, GC law, minimum"
+ },
+ "pnDesignLadderEightHundredRSeven": {
+  "band": [
+   27.95,
+   28.05
+  ],
+  "notebook": "06_design",
+  "text": "28.0",
+  "value": 28.014631252264678,
+  "what": "Table timescale_ladder, 800 K: R7 gross/net"
+ },
+ "pnDesignLadderEightHundredSN": {
+  "band": [
+   96.5,
+   97.5
+  ],
+  "notebook": "06_design",
+  "text": "97",
+  "value": 96.84705860458985,
+  "what": "Table timescale_ladder, 800 K: GC S/N"
+ },
+ "pnDesignLadderEightHundredTof": {
+  "band": [
+   86.5,
+   87.5
+  ],
+  "notebook": "06_design",
+  "text": "87",
+  "value": 87.08132905175017,
+  "what": "Table timescale_ladder, 800 K: 1/|TOF| (s)"
+ },
+ "pnDesignLadderEightHundredXCO": {
+  "band": [
+   0.00965,
+   0.00975
+  ],
+  "notebook": "06_design",
+  "text": "0.0097",
+  "value": 0.009684705860458985,
+  "what": "Table timescale_ladder, 800 K: outlet x_CO at 0.5 g"
+ },
+ "pnDesignLadderSevenFiftyRSeven": {
+  "band": [
+   9.85,
+   9.95
+  ],
+  "notebook": "06_design",
+  "text": "9.9",
+  "value": 9.91466211236193,
+  "what": "Table timescale_ladder, 750 K: R7 gross/net"
+ },
+ "pnDesignLadderSevenFiftySN": {
+  "band": [
+   51.5,
+   52.5
+  ],
+  "notebook": "06_design",
+  "text": "52",
+  "value": 51.963753727041066,
+  "what": "Table timescale_ladder, 750 K: GC S/N"
+ },
+ "pnDesignLadderSevenFiftyTof": {
+  "band": [
+   161.5,
+   162.5
+  ],
+  "notebook": "06_design",
+  "text": "162",
+  "value": 162.39527636700154,
+  "what": "Table timescale_ladder, 750 K: 1/|TOF| (s)"
+ },
+ "pnDesignLadderSevenFiftyXCO": {
+  "band": [
+   0.00515,
+   0.00525
+  ],
+  "notebook": "06_design",
+  "text": "0.0052",
+  "value": 0.005196375372704107,
+  "what": "Table timescale_ladder, 750 K: outlet x_CO at 0.5 g"
+ },
+ "pnDesignLadderSevenHundredRSeven": {
+  "band": [
+   3.55,
+   3.65
+  ],
+  "notebook": "06_design",
+  "text": "3.6",
+  "value": 3.606968826756101,
+  "what": "Table timescale_ladder, 700 K: R7 gross/net"
+ },
+ "pnDesignLadderSevenHundredSN": {
+  "band": [
+   24.5,
+   25.5
+  ],
+  "notebook": "06_design",
+  "text": "25",
+  "value": 25.236681333369884,
+  "what": "Table timescale_ladder, 700 K: GC S/N"
+ },
+ "pnDesignLadderSevenHundredTof": {
+  "band": [
+   337.5,
+   338.5
+  ],
+  "notebook": "06_design",
+  "text": "338",
+  "value": 338.1860631655553,
+  "what": "Table timescale_ladder, 700 K: 1/|TOF| (s)"
+ },
+ "pnDesignLadderSevenHundredXCO": {
+  "band": [
+   0.00245,
+   0.00255
+  ],
+  "notebook": "06_design",
+  "text": "0.0025",
+  "value": 0.0025236681333369883,
+  "what": "Table timescale_ladder, 700 K: outlet x_CO at 0.5 g"
+ },
+ "pnDesignLadderSixFiftyRSeven": {
+  "band": [
+   1.65,
+   1.75
+  ],
+  "notebook": "06_design",
+  "text": "1.7",
+  "value": 1.7376117584053181,
+  "what": "Table timescale_ladder, 650 K: R7 gross/net"
+ },
+ "pnDesignLadderSixFiftySN": {
+  "band": [
+   10.5,
+   11.5
+  ],
+  "notebook": "06_design",
+  "text": "11",
+  "value": 10.68798987262273,
+  "what": "Table timescale_ladder, 650 K: GC S/N"
+ },
+ "pnDesignLadderSixFiftyTof": {
+  "band": [
+   828.5,
+   829.5
+  ],
+  "notebook": "06_design",
+  "text": "829",
+  "value": 828.61070119957,
+  "what": "Table timescale_ladder, 650 K: 1/|TOF| (s)"
+ },
+ "pnDesignLadderSixFiftyXCO": {
+  "band": [
+   0.00105,
+   0.00115
+  ],
+  "notebook": "06_design",
+  "text": "0.0011",
+  "value": 0.001068798987262273,
+  "what": "Table timescale_ladder, 650 K: outlet x_CO at 0.5 g"
+ },
+ "pnDesignLadderSixHundredRSeven": {
+  "band": [
+   1.15,
+   1.25
+  ],
+  "notebook": "06_design",
+  "text": "1.2",
+  "value": 1.2332567884168681,
+  "what": "Table timescale_ladder, 600 K: R7 gross/net"
+ },
+ "pnDesignLadderSixHundredSN": {
+  "band": [
+   3.55,
+   3.65
+  ],
+  "notebook": "06_design",
+  "text": "3.6",
+  "value": 3.6438076524318035,
+  "what": "Table timescale_ladder, 600 K: GC S/N"
+ },
+ "pnDesignLadderSixHundredTof": {
+  "band": [
+   2690.5,
+   2691.5
+  ],
+  "notebook": "06_design",
+  "text": "2691",
+  "value": 2690.958378174181,
+  "what": "Table timescale_ladder, 600 K: 1/|TOF| (s)"
+ },
+ "pnDesignLadderSixHundredXCO": {
+  "band": [
+   0.000355,
+   0.000365
+  ],
+  "notebook": "06_design",
+  "text": "0.00036",
+  "value": 0.0003643807652431804,
+  "what": "Table timescale_ladder, 600 K: outlet x_CO at 0.5 g"
+ },
+ "pnDesignLadderSixTwentyFiveRSeven": {
+  "band": [
+   1.35,
+   1.45
+  ],
+  "notebook": "06_design",
+  "text": "1.4",
+  "value": 1.4061606789813075,
+  "what": "Table timescale_ladder, 625 K: R7 gross/net"
+ },
+ "pnDesignLadderSixTwentyFiveSN": {
+  "band": [
+   6.45,
+   6.55
+  ],
+  "notebook": "06_design",
+  "text": "6.5",
+  "value": 6.462833754091186,
+  "what": "Table timescale_ladder, 625 K: GC S/N"
+ },
+ "pnDesignLadderSixTwentyFiveTof": {
+  "band": [
+   1424.5,
+   1425.5
+  ],
+  "notebook": "06_design",
+  "text": "1425",
+  "value": 1425.0644018100618,
+  "what": "Table timescale_ladder, 625 K: 1/|TOF| (s)"
+ },
+ "pnDesignLadderSixTwentyFiveXCO": {
+  "band": [
+   0.000645,
+   0.000655
+  ],
+  "notebook": "06_design",
+  "text": "0.00065",
+  "value": 0.0006462833754091186,
+  "what": "Table timescale_ladder, 625 K: outlet x_CO at 0.5 g"
+ },
+ "pnDesignTauOHStarSevenHundred": {
+  "band": [
+   51.05,
+   51.15
+  ],
+  "notebook": "06_design",
+  "text": "51.1",
+  "value": 51.11514299637398,
+  "what": "OH* turnover time at 700 K, 0.5 g (us)"
+ },
+ "pnDesignTauOStarSevenHundred": {
+  "band": [
+   1.355,
+   1.365
+  ],
+  "notebook": "06_design",
+  "text": "1.36",
+  "value": 1.3588275907614271,
+  "what": "O* turnover time at 700 K, 0.5 g (us)"
+ },
+ "pnDesignWashoutTau": {
+  "band": [
+   12.45,
+   12.55
+  ],
+  "notebook": "06_design",
+  "text": "12.5",
+  "value": 12.500000000000002,
+  "what": "E8 CSTR gas residence time (s)"
+ }
+}

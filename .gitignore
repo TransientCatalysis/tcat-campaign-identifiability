@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+results/_smoke.json
+results/coox_levels_v3_try1.json
+*.draft.ipynb
+*.failed.ipynb
+__pycache__/
+results/*.log
+results/rxnlab_example/

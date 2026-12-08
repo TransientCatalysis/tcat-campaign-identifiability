@@ -1,0 +1,102 @@
+{
+ "pnFimCondMant": {
+  "band": [
+   6.555,
+   6.565
+  ],
+  "notebook": "02_identifiability",
+  "text": "6.56",
+  "value": 6.557876703762416,
+  "what": "eight-design condition number (x1e13)"
+ },
+ "pnFimCrossPLean": {
+  "band": [
+   0.03065,
+   0.03075
+  ],
+  "notebook": "02_identifiability",
+  "text": "0.0307",
+  "value": 0.030693930438650804,
+  "what": "grid pressure nearest 0.03 bar (bar)"
+ },
+ "pnFimCrossPMaxSens": {
+  "band": [
+   0.0025,
+   0.0035
+  ],
+  "notebook": "02_identifiability",
+  "text": "0.003",
+  "value": 0.003000000000000001,
+  "what": "pressure of largest |dtheta/dEa2| (bar)"
+ },
+ "pnFimCrossThetaLean": {
+  "band": [
+   0.8435,
+   0.8445
+  ],
+  "notebook": "02_identifiability",
+  "text": "0.844",
+  "value": 0.8442570289438263,
+  "what": "CO coverage at the grid point nearest 0.03 bar"
+ },
+ "pnFimCrossThetaRich": {
+  "band": [
+   0.9885,
+   0.9895
+  ],
+  "notebook": "02_identifiability",
+  "text": "0.989",
+  "value": 0.9888203203720107,
+  "what": "CO coverage at p_CO = 0.5 bar, 500 K"
+ },
+ "pnFimGasStrongMant": {
+  "band": [
+   6.045,
+   6.055
+  ],
+  "notebook": "02_identifiability",
+  "text": "6.05",
+  "value": 6.052997199412231,
+  "what": "500 K gas design alone: strong eigenvalue (x1e7 eV^-2)"
+ },
+ "pnFimGasWeakMant": {
+  "band": [
+   9.075,
+   9.085
+  ],
+  "notebook": "02_identifiability",
+  "text": "9.08",
+  "value": 9.083569586095935,
+  "what": "500 K gas design alone: weak eigenvalue (x1e-7 eV^-2)"
+ },
+ "pnFimMixMant": {
+  "band": [
+   1.95,
+   2.05
+  ],
+  "notebook": "02_identifiability",
+  "text": "2.0",
+  "value": 1.9567964955590709,
+  "what": "Ea3 component of the stiff eigenvector (x1e-6)"
+ },
+ "pnFimStrongMant": {
+  "band": [
+   6.045,
+   6.055
+  ],
+  "notebook": "02_identifiability",
+  "text": "6.05",
+  "value": 6.053344432497375,
+  "what": "eight-design sum: strong eigenvalue (x1e7 eV^-2)"
+ },
+ "pnFimWeakMant": {
+  "band": [
+   9.225,
+   9.235
+  ],
+  "notebook": "02_identifiability",
+  "text": "9.23",
+  "value": 9.230646908967383,
+  "what": "eight-design sum: weak eigenvalue (x1e-7 eV^-2)"
+ }
+}

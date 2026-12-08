@@ -1,0 +1,14 @@
+{
+  "description": "BEP (Brønsted-Evans-Polanyi) class library. Ea = alpha*dE + beta (eV). Source: each class's source DOI. The O-H, HO-H and O-O pairs are unweighted fits of Ea to dE over archived Catalysis-Hub (211) records (Winther et al. 2019, doi:10.1038/s41597-019-0081-y) that credit Wang et al. 2011 (doi:10.1007/s10562-010-0477-y; O-H, HO-H) and Falsig et al. 2014 (doi:10.1007/s11244-013-0164-5; O-O), converted to BEP form as in G. S. Gusmao, PhD dissertation, Georgia Tech 2023, Table 2.1 (hdl:1853/73210)",
+  "classes": {
+    "eq":        {"alpha": 1.00,     "beta": 0.00,     "source": "none",                       "description": "Equilibrated step"},
+    "H":         {"alpha": 0.69,     "beta": 0.73,     "source": "10.1038/ncomms14621",        "description": "Generic H-involved"},
+    "noH":       {"alpha": 0.73,     "beta": 1.04,     "source": "10.1038/ncomms14621",        "description": "Generic no-H"},
+    "H-H":       {"alpha": 0.54,     "beta": 0.60,     "source": "10.1039/c1cp20547a",         "description": "H2 activation"},
+    "O-H":       {"alpha": 0.651810, "beta": 1.018627, "source": "10.1007/s10562-010-0477-y",  "description": "O-H bond"},
+    "HO-H":      {"alpha": 0.593447, "beta": 1.019510, "source": "10.1007/s10562-010-0477-y",  "description": "H2O -> OH + H"},
+    "O-O":       {"alpha": 0.552285, "beta": 1.033102, "source": "10.1007/s10562-010-0477-y",  "description": "O-O bond"},
+    "CO-OH":     {"alpha": 0.01,     "beta": 0.81,     "source": "10.1021/cs400664z",          "description": "CO + OH -> COOH"},
+    "CO-O":      {"alpha": 0.26,     "beta": 1.13,     "source": "medford-data",               "description": "CO + O -> CO2"}
+  }
+}

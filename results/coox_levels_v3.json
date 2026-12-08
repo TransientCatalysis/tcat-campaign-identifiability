@@ -1,0 +1,350 @@
+{
+ "protocol": "CO-oxidation progressive levels (Table 6 / Fig. 4a) on the regenerated data.\n\nProtocol kept from the archived refit_coox_v2.py:\n  parameters  ln A (3, Arrhenius mode, T-independent) and Ea (3); dE fixed\n  priors      ln A ~ N(ln(kB 500/h), 1.0); Ea1 ~ N(0, 1e-3); Ea2, Ea3 ~ N(Ea_init, 0.5)\n  starts      5 seeds, Ea_init = truth + U(-0.25, 0.25) on Ea2/Ea3 from default_rng(1000 + seed)\n  residuals   sigma-normalised (GC per point; E9 band 0.01)\nChanged (numerical method): the archived run used a fixed Adam budget (40 x 50, lr 1e-3);\nhere each start is driven to a converged MAP by scipy least_squares (trust-region reflective,\nfinite-difference Jacobian), with the convergence status recorded.\n\nLevels: L1 = E1; L3 = E2 + E4; L4 = L3 + E9 (450, 500 K). L2 (E1 + E8) is held: see E8 note.\nUsage: python fit_coox_levels.py [--levels L1,L3,L4] [--seeds 5] [--procs 8]\n",
+ "runs": [
+  {
+   "level": "L3",
+   "seed": 0,
+   "Ea_fit": [
+    -8.340058704497953e-06,
+    1.0191735488716023,
+    0.803863005642063
+   ],
+   "chi2_per_N": 1.0261518087507255,
+   "status": 3,
+   "wall_s": 131.96454405784607,
+   "abs_dEa": [
+    8.340058704497953e-06,
+    0.03817354887160229,
+    0.05386300564206303
+   ],
+   "ok": true,
+   "note": "recovered from run log (ln A not logged)"
+  },
+  {
+   "level": "L3",
+   "seed": 1,
+   "Ea_fit": [
+    2.007707605598552e-06,
+    1.0191550911373888,
+    0.5077287814476604
+   ],
+   "chi2_per_N": 1.0261773321248022,
+   "status": 3,
+   "wall_s": 140.51219201087952,
+   "abs_dEa": [
+    2.007707605598552e-06,
+    0.0381550911373888,
+    0.24227121855233957
+   ],
+   "ok": true,
+   "note": "recovered from run log (ln A not logged)"
+  },
+  {
+   "level": "L3",
+   "seed": 2,
+   "Ea_fit": [
+    -1.2638733904162e-05,
+    1.0191637626638976,
+    0.6820755662298317
+   ],
+   "chi2_per_N": 1.026170131394663,
+   "status": 3,
+   "wall_s": 141.87774896621704,
+   "abs_dEa": [
+    1.2638733904162e-05,
+    0.03816376266389765,
+    0.06792443377016832
+   ],
+   "ok": true,
+   "note": "recovered from run log (ln A not logged)"
+  },
+  {
+   "level": "L1",
+   "seed": 0,
+   "Ea_fit": [
+    1.877340970660335e-21,
+    0.9822010896492308,
+    0.8001366229952225
+   ],
+   "chi2_per_N": 0.5735251212753092,
+   "status": 3,
+   "wall_s": 161.29384779930115,
+   "abs_dEa": [
+    1.877340970660335e-21,
+    0.0012010896492308243,
+    0.05013662299522248
+   ],
+   "ok": true,
+   "note": "recovered from run log (ln A not logged)"
+  },
+  {
+   "level": "L1",
+   "seed": 2,
+   "Ea_fit": [
+    2.5667628350984535e-05,
+    0.9807677475711705,
+    0.678514784565106
+   ],
+   "chi2_per_N": 0.5735106234514668,
+   "status": 3,
+   "wall_s": 170.99794697761536,
+   "abs_dEa": [
+    2.5667628350984535e-05,
+    0.0002322524288295158,
+    0.07148521543489395
+   ],
+   "ok": true,
+   "note": "recovered from run log (ln A not logged)"
+  },
+  {
+   "level": "L3",
+   "seed": 3,
+   "Ea_fit": [
+    -5.9273409095571614e-05,
+    1.0191547512090635,
+    0.6282310657646496
+   ],
+   "chi2_per_N": 1.026177302391015,
+   "status": 3,
+   "wall_s": 246.04747796058655,
+   "abs_dEa": [
+    5.9273409095571614e-05,
+    0.03815475120906353,
+    0.1217689342353504
+   ],
+   "ok": true,
+   "note": "recovered from run log (ln A not logged)"
+  },
+  {
+   "level": "L4",
+   "seed": 0,
+   "Ea_fit": [
+    -2.258064166879098e-05,
+    1.0191609732458402,
+    0.7793562323160075
+   ],
+   "chi2_per_N": 0.9810390560504907,
+   "status": 3,
+   "wall_s": 273.47658014297485,
+   "abs_dEa": [
+    2.258064166879098e-05,
+    0.038160973245840224,
+    0.02935623231600748
+   ],
+   "ok": true,
+   "note": "recovered from run log (ln A not logged)"
+  },
+  {
+   "level": "L4",
+   "seed": 2,
+   "Ea_fit": [
+    -4.6773751887996615e-08,
+    1.019166355909673,
+    0.7114774292712792
+   ],
+   "chi2_per_N": 0.9813387484889354,
+   "status": 3,
+   "wall_s": 281.7004039287567,
+   "abs_dEa": [
+    4.6773751887996615e-08,
+    0.0381663559096731,
+    0.038522570728720784
+   ],
+   "ok": true,
+   "note": "recovered from run log (ln A not logged)"
+  },
+  {
+   "level": "L4",
+   "seed": 1,
+   "Ea_fit": [
+    1.253747250674005e-21,
+    1.019168660998615,
+    0.5079260337407886
+   ],
+   "chi2_per_N": 0.9814891984370135,
+   "status": 3,
+   "wall_s": 328.3749921321869,
+   "abs_dEa": [
+    1.253747250674005e-21,
+    0.038168660998615045,
+    0.2420739662592114
+   ],
+   "ok": true,
+   "note": "recovered from run log (ln A not logged)"
+  },
+  {
+   "level": "L3",
+   "seed": 4,
+   "Ea_fit": [
+    7.175508115225651e-07,
+    1.019161705954672,
+    0.5650846731323772
+   ],
+   "chi2_per_N": 1.026172375291697,
+   "status": 3,
+   "wall_s": 391.0230231285095,
+   "abs_dEa": [
+    7.175508115225651e-07,
+    0.038161705954672054,
+    0.1849153268676228
+   ],
+   "ok": true,
+   "note": "recovered from run log (ln A not logged)"
+  },
+  {
+   "level": "L1",
+   "seed": 1,
+   "Ea_fit": [
+    1.939255929263269e-21,
+    0.9825608409747685,
+    0.5061532872464258
+   ],
+   "chi2_per_N": 0.5735097238474117,
+   "status": 3,
+   "wall_s": 604.1473259925842,
+   "abs_dEa": [
+    1.939255929263269e-21,
+    0.001560840974768496,
+    0.24384671275357417
+   ],
+   "ok": true,
+   "note": "recovered from run log (ln A not logged)"
+  },
+  {
+   "level": "L1",
+   "seed": 4,
+   "Ea_fit": [
+    1.360025479987908e-05,
+    0.9484641451178957,
+    0.5650736051821746
+   ],
+   "chi2_per_N": 0.5735097739265969,
+   "status": 3,
+   "wall_s": 740.4246010780334,
+   "abs_dEa": [
+    1.360025479987908e-05,
+    0.03253585488210431,
+    0.18492639481782536
+   ],
+   "ok": true,
+   "note": "recovered from run log (ln A not logged)"
+  },
+  {
+   "level": "L4",
+   "seed": 3,
+   "Ea_fit": [
+    8.949862749146028e-08,
+    1.0191630150661364,
+    0.7922583021591793
+   ],
+   "chi2_per_N": 0.9811697345491307,
+   "status": 3,
+   "wall_s": 682.7675702571869,
+   "abs_dEa": [
+    8.949862749146028e-08,
+    0.038163015066136396,
+    0.04225830215917925
+   ],
+   "ok": true,
+   "note": "recovered from run log (ln A not logged)"
+  },
+  {
+   "level": "L1",
+   "seed": 3,
+   "Ea_fit": [
+    1.6463589774123806e-05,
+    0.9598097146483329,
+    0.6283769181398179
+   ],
+   "chi2_per_N": 0.5735099934974098,
+   "status": 3,
+   "wall_s": 1238.6467168331146,
+   "abs_dEa": [
+    1.6463589774123806e-05,
+    0.021190285351667115,
+    0.12162308186018211
+   ],
+   "ok": true,
+   "note": "recovered from run log (ln A not logged)"
+  },
+  {
+   "level": "L4",
+   "seed": 4,
+   "Ea_init": [
+    0.0,
+    0.7314402263703574,
+    0.5650756560638157
+   ],
+   "Ea_fit": [
+    -2.9050056429706964e-09,
+    1.019161372700694,
+    0.7423553395543763
+   ],
+   "logA_fit": [
+    29.97476085312689,
+    30.873459915104306,
+    29.953827899211063
+   ],
+   "abs_dEa": [
+    2.9050056429706964e-09,
+    0.038161372700694085,
+    0.00764466044562373
+   ],
+   "chi2": 79.47597898984034,
+   "n_points": 81,
+   "chi2_per_N": 0.9811849258004981,
+   "objective": 80.74123057093773,
+   "status": 3,
+   "message": "`xtol` termination condition is satisfied.",
+   "nfev": 53,
+   "optimality": 18728.013234045335,
+   "forward_failures": 4,
+   "wall_s": 833.5412089824677,
+   "ok": true
+  }
+ ],
+ "summary": {
+  "L1": {
+   "n_ok": 5,
+   "mean_abs_dEa": [
+    1.1146294584997486e-05,
+    0.011344064657320052,
+    0.1344036055723396
+   ],
+   "std_abs_dEa": [
+    9.936241232566887e-06,
+    0.013176523164566911,
+    0.07176814878359894
+   ],
+   "mean_chi2_per_N": 0.5735130471996389
+  },
+  "L3": {
+   "n_ok": 5,
+   "mean_abs_dEa": [
+    1.6595492024270535e-05,
+    0.03816177196732486,
+    0.13414858381350883
+   ],
+   "std_abs_dEa": [
+    2.1772116071086147e-05,
+    6.878767914004012e-06,
+    0.07106677729875367
+   ],
+   "mean_chi2_per_N": 1.0261697899905804
+  },
+  "L4": {
+   "n_ok": 5,
+   "mean_abs_dEa": [
+    4.543963810762682e-06,
+    0.03816407558419177,
+    0.07197114638174854
+   ],
+   "std_abs_dEa": [
+    9.018398403641096e-06,
+    2.975926434886571e-06,
+    0.08589593395382174
+   ],
+   "mean_chi2_per_N": 0.9812443326652136
+  }
+ }
+}

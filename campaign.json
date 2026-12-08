@@ -1,0 +1,71 @@
+{
+  "schema_version": "0.10.0",
+  "campaign_id": "tcat-campaign-identifiability",
+  "title": "Which kinetic parameters gas, infrared and isotope-switch measurements recover: a synthetic benchmark on CO oxidation and the reverse water-gas shift",
+  "description": "Reproduction campaign for Gusmão, Yu & Medford, \"Parameter identifiability in inverse microkinetic modeling: a synthetic multimodal benchmark\". Synthetic data only, generated here from known kinetics (frozen generating parameters and noise draws, DFT-derived energies), with forward models on the library tcat-kinetics and cross-checks against CIRCX. Every number, table and figure in the paper and its Supporting Information is produced by one of the notebooks listed below.",
+  "status": "active",
+  "maturity": {
+    "rung": "working"
+  },
+  "spokes": [
+    {
+      "name": "tcat-kinetics",
+      "kind": "library",
+      "version": "0.3.0",
+      "digest": "12240376"
+    }
+  ],
+  "artifacts": [
+    {
+      "ref": "examples/00_mechanisms.ipynb (this repository)",
+      "kind": "external",
+      "role": "The two mechanisms (CO oxidation on Pt, three steps; reverse water-gas shift on Rh(211), seven steps on two site types) and their stoichiometric rank: paper Tables 1-2, SI Fig. S1 and Table S3."
+    },
+    {
+      "ref": "examples/00a_input_energies.ipynb (this repository)",
+      "kind": "external",
+      "role": "Provenance of the generating energies from the selected DFT (211) energies and scaling relations: SI Tables S1-S2."
+    },
+    {
+      "ref": "examples/01_synthetic.ipynb (this repository)",
+      "kind": "external",
+      "role": "The synthetic gas-composition data, regenerated from the generating parameters and the fixed noise draws: Fig. 1 and SI Fig. S2."
+    },
+    {
+      "ref": "examples/02_identifiability.ipynb (this repository)",
+      "kind": "external",
+      "role": "Fisher information of each experiment and coverage against CO pressure: Figs. 2 and 5."
+    },
+    {
+      "ref": "examples/03_coox_recovery.ipynb (this repository)",
+      "kind": "external",
+      "role": "CO-oxidation parameter recovery from gas data and the 500 K isotope-switch fits: Table 5, Fig. 3a, SI Section S5."
+    },
+    {
+      "ref": "examples/04_rwgs_recovery.ipynb (this repository)",
+      "kind": "external",
+      "role": "RWGS parameter recovery from gas data on the two-site model: Table 6, Fig. 3b."
+    },
+    {
+      "ref": "examples/05_profiles.ipynb (this repository)",
+      "kind": "external",
+      "role": "Profile likelihoods (refit with one barrier held fixed) and the R3 and R5 limits: Fig. 4."
+    },
+    {
+      "ref": "examples/06_design.ipynb (this repository)",
+      "kind": "external",
+      "role": "Where to sample: catalyst loading near the depletion front, and RWGS turnover: Table 7."
+    },
+    {
+      "ref": "examples/07_isotope_switch.ipynb (this repository)",
+      "kind": "external",
+      "role": "Isotope-switch rate and sampling design, with the 2 x 256 repeated-noise study: Table 8, Figs. 6-7."
+    },
+    {
+      "ref": "examples/08_verification.ipynb (this repository)",
+      "kind": "external",
+      "role": "Forward cross-checks against the independent CIRCX v0.1.0 solver and its released reference outputs."
+    }
+  ],
+  "notes": "Synthetic data only; nothing here is a measurement. Manifest and lockfile: `tcat-campaign pin .` records the installed library identities, `tcat-campaign check .` enforces them. Paper numbers: `pipeline/export_paper_numbers.py --check`."
+}

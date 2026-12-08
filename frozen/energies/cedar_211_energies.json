@@ -1,0 +1,293 @@
+{
+ "source": "DFT/ run tree of Gabriel Gusmão's archived Quantum ESPRESSO calculations (run paths below are relative to it; public deposit pending)",
+ "rule": "Extract the raw DFT total energies behind the RWGS (211) records from Gabriel's archived runs.\n\nSource: DFT/ run tree of Gabriel Gusmão's archived calculations (Quantum ESPRESSO via\nASE; final stage PBE, 500 eV / 5000 eV cutoffs, 4x4x1 k-points, Gaussian smearing 0.05 eV,\nspin-polarized, dipole correction, fmax 0.03 eV/A; 3x3 four-layer (211) slab, 10 A vacuum).\nSelection rule = Gabriel's scrapper.py: per species, the least \"SUCCESS: Total Energy: E; 2\"\n(stage-2) energy over all adsorption-site runs. Clean slab: metals/<M>/bulk/\n4_cstr_layers2_repeat3+1+4_vacuum10 (stage 2). Gas molecules: DFT/molecules/<X>.\n\n    python pipeline/extract_cedar_211.py <path to the DFT/ run tree>\nWrites frozen/energies/cedar_211_energies.json (energies, source run paths, settings).\n",
+ "gas": {
+  "CO_g": {
+   "E_eV": -816.4028851618795,
+   "run": "molecules/CO/20_09_22_16_17_20"
+  },
+  "H2_g": {
+   "E_eV": -31.723016889490747,
+   "run": "molecules/H2/20_09_22_16_17_21"
+  },
+  "CO2_g": {
+   "E_eV": -1384.476584481768,
+   "run": "molecules/CO2/20_09_22_16_17_23"
+  },
+  "H2O_g": {
+   "E_eV": -599.0477209522758,
+   "run": "molecules/H2O/20_09_22_16_17_20"
+  }
+ },
+ "metals": {
+  "Cu": {
+   "*": {
+    "E_eV": -197764.13524487056,
+    "run": "metals/Cu/bulk/4_cstr_layers2_repeat3+1+4_vacuum10/20_04_07_20_20_15"
+   },
+   "CO*_s": {
+    "E_eV": -198581.50078387136,
+    "run": "metals/Cu/slab/211_334/CO/sbr/20_01_13_21_35_59"
+   },
+   "O*_s": {
+    "E_eV": -198330.77548415912,
+    "run": "metals/Cu/slab/211_334/O/sbr/20_01_13_21_36_00"
+   },
+   "OH*_s": {
+    "E_eV": -198347.6541002922,
+    "run": "metals/Cu/slab/211_334/OH/sbr/20_01_13_21_36_02"
+   },
+   "H*_h": {
+    "E_eV": -197780.26652348536,
+    "run": "metals/Cu/slab/211_334/H/sbr/20_01_13_21_36_03"
+   },
+   "H2O*_s": {
+    "E_eV": -198363.55875498443,
+    "run": "metals/Cu/slab/211_334/H2O/fbr/20_01_13_21_35_59"
+   },
+   "CO2*_s": {
+    "E_eV": -199148.63763098628,
+    "run": "metals/Cu/slab/211_334/CO2/C1_bridge_GG/20_02_17_22_16_03"
+   }
+  },
+  "Pd": {
+   "*": {
+    "E_eV": -123999.1252831781,
+    "run": "metals/Pd/bulk/4_cstr_layers2_repeat3+1+4_vacuum10/20_06_29_19_49_48"
+   },
+   "CO*_s": {
+    "E_eV": -124817.49385750228,
+    "run": "metals/Pd/slab/211_334/CO/C1_bridge_GG/20_05_06_19_59_39"
+   },
+   "O*_s": {
+    "E_eV": -124565.10123543732,
+    "run": "metals/Pd/slab/211_334/O/O1_bridge_GG/20_05_06_20_00_16"
+   },
+   "OH*_s": {
+    "E_eV": -124582.14412156855,
+    "run": "metals/Pd/slab/211_334/OH/O1_bridge_GG/20_05_06_20_01_03"
+   },
+   "H*_h": {
+    "E_eV": -124015.5693863543,
+    "run": "metals/Pd/slab/211_334/H/H1_hcp_GG/20_05_06_20_02_04"
+   },
+   "H2O*_s": {
+    "E_eV": -124598.47022851756,
+    "run": "metals/Pd/slab/211_334/H2O/O1_hcp_GG/20_05_06_19_59_46"
+   },
+   "CO2*_s": {
+    "E_eV": -125383.63859999587,
+    "run": "metals/Pd/slab/211_334/CO2/O1_hcp_GG/20_05_06_20_00_39"
+   }
+  },
+  "Pt": {
+   "*": {
+    "E_eV": -103185.77343392055,
+    "run": "metals/Pt/bulk/4_cstr_layers2_repeat3+1+4_vacuum10/20_04_29_00_03_20"
+   },
+   "CO*_s": {
+    "E_eV": -104004.22135090696,
+    "run": "metals/Pt/slab/211_334/CO/C1_bridge_GG/20_05_06_20_02_34"
+   },
+   "O*_s": {
+    "E_eV": -103752.08196721588,
+    "run": "metals/Pt/slab/211_334/O/O1_bridge_GG/20_05_06_20_03_11"
+   },
+   "OH*_s": {
+    "E_eV": -103768.87322129177,
+    "run": "metals/Pt/slab/211_334/OH/O1_bridge_GG/20_05_06_20_04_02"
+   },
+   "H*_h": {
+    "E_eV": -103202.24056342484,
+    "run": "metals/Pt/slab/211_334/H/H1_bridge_GG/20_05_06_20_05_16"
+   },
+   "H2O*_s": {
+    "E_eV": -103785.24111601207,
+    "run": "metals/Pt/slab/211_334/H2O/O1_top_GG/20_05_06_20_02_41"
+   },
+   "CO2*_s": {
+    "E_eV": -104570.26129588137,
+    "run": "metals/Pt/slab/211_334/CO2/C1_top_GG/20_05_06_20_03_34"
+   }
+  },
+  "Rh": {
+   "*": {
+    "E_eV": -106234.5995163207,
+    "run": "metals/Rh/bulk/4_cstr_layers2_repeat3+1+4_vacuum10/20_04_29_00_03_21"
+   },
+   "CO*_s": {
+    "E_eV": -107053.08696601058,
+    "run": "metals/Rh/slab/211_334/CO/C1_bridge_GG/20_05_06_20_05_52"
+   },
+   "O*_s": {
+    "E_eV": -106801.58297831393,
+    "run": "metals/Rh/slab/211_334/O/O1_fourf_GG/21_01_21_19_43_46"
+   },
+   "OH*_s": {
+    "E_eV": -106818.14681928976,
+    "run": "metals/Rh/slab/211_334/OH/O1_fourf_GG/21_01_21_19_43_31"
+   },
+   "H*_h": {
+    "E_eV": -106251.023530739,
+    "run": "metals/Rh/slab/211_334/H/H1_bridge_GG/20_05_06_20_08_41"
+   },
+   "H2O*_s": {
+    "E_eV": -106834.08277016148,
+    "run": "metals/Rh/slab/211_334/H2O/O1_top_GG/20_05_06_20_06_01"
+   },
+   "CO2*_s": {
+    "E_eV": -107619.38506065501,
+    "run": "metals/Rh/slab/211_334/CO2/C1_bridge_GG/20_05_06_20_07_09"
+   }
+  },
+  "Ag": {
+   "*": {
+    "E_eV": -140714.14766308368,
+    "run": "metals/Ag/bulk/4_cstr_layers2_repeat3+1+4_vacuum10/20_04_29_00_03_21"
+   },
+   "CO*_s": {
+    "E_eV": -141530.91493315564,
+    "run": "metals/Ag/slab/211_334/CO/C1_top_GG/20_05_06_20_09_11"
+   },
+   "O*_s": {
+    "E_eV": -141279.5908252164,
+    "run": "metals/Ag/slab/211_334/O/O1_fourf_GG/21_05_15_21_32_07"
+   },
+   "OH*_s": {
+    "E_eV": -141296.98924278963,
+    "run": "metals/Ag/slab/211_334/OH/O1_bridge_GG/20_05_06_20_10_40"
+   },
+   "H*_h": {
+    "E_eV": -140729.81890660615,
+    "run": "metals/Ag/slab/211_334/H/H1_fourf_GG/21_05_15_21_32_08"
+   },
+   "H2O*_s": {
+    "E_eV": -141313.3824776607,
+    "run": "metals/Ag/slab/211_334/H2O/O1_hcp_GG/20_05_06_20_09_17"
+   },
+   "CO2*_s": {
+    "E_eV": -142098.65096562437,
+    "run": "metals/Ag/slab/211_334/CO2/C1_bridge_GG/20_05_06_20_10_13"
+   }
+  },
+  "Au": {
+   "*": {
+    "E_eV": -134520.54643832348,
+    "run": "metals/Au/bulk/4_cstr_layers2_repeat3+1+4_vacuum10/20_04_29_00_03_21"
+   },
+   "CO*_s": {
+    "E_eV": -135337.6152346759,
+    "run": "metals/Au/slab/211_334/CO/C1_top_GG/20_05_06_20_12_07"
+   },
+   "O*_s": {
+    "E_eV": -135085.53163151606,
+    "run": "metals/Au/slab/211_334/O/O1_fourf_GG/21_01_21_19_45_36"
+   },
+   "OH*_s": {
+    "E_eV": -135103.0990248665,
+    "run": "metals/Au/slab/211_334/OH/O1_bridge_GG/20_05_06_20_13_32"
+   },
+   "H*_h": {
+    "E_eV": -134536.39847626426,
+    "run": "metals/Au/slab/211_334/H/H1_bridge_GG/20_05_06_20_14_28"
+   },
+   "H2O*_s": {
+    "E_eV": -135119.78106690792,
+    "run": "metals/Au/slab/211_334/H2O/O1_bridge_GG/20_05_06_20_12_13"
+   },
+   "CO2*_s": {
+    "E_eV": -135905.04758469027,
+    "run": "metals/Au/slab/211_334/CO2/C1_top_GG/20_05_06_20_13_09"
+   }
+  }
+ },
+ "settings_example": {
+  "0": {
+   "kpts": [
+    1,
+    1,
+    1
+   ],
+   "xc": "PBE",
+   "ion_dynamics": "ase3",
+   "fmax": 0.1,
+   "calculation": "relax",
+   "convergence": {
+    "energy": 0.0005,
+    "mixing": 0.1,
+    "nmix": 10,
+    "mixing_mode": "local-TF",
+    "maxsteps": 9999,
+    "diag": "david"
+   },
+   "nbands": -10,
+   "pw": 450,
+   "dw": 4500,
+   "sigma": 0.05,
+   "smearing": "gauss",
+   "spinpol": false,
+   "dipole": {
+    "status": false
+   },
+   "nstep": 99999
+  },
+  "1": {
+   "kpts": [
+    4,
+    4,
+    1
+   ],
+   "xc": "PBE",
+   "ion_dynamics": "ase3",
+   "fmax": 0.03,
+   "calculation": "relax",
+   "convergence": {
+    "energy": 1e-06,
+    "mixing": 0.5,
+    "nmix": 10,
+    "mixing_mode": "local-TF",
+    "maxsteps": 9999,
+    "diag": "david"
+   },
+   "nbands": -10,
+   "pw": 500,
+   "dw": 5000,
+   "sigma": 0.05,
+   "smearing": "gauss",
+   "spinpol": true,
+   "dipole": {
+    "status": false
+   },
+   "nstep": 99999
+  },
+  "2": {
+   "kpts": [
+    4,
+    4,
+    1
+   ],
+   "xc": "PBE",
+   "ion_dynamics": "ase3",
+   "fmax": 0.03,
+   "calculation": "relax",
+   "convergence": {
+    "energy": 1e-06,
+    "mixing": 0.5,
+    "nmix": 10,
+    "mixing_mode": "local-TF",
+    "maxsteps": 9999,
+    "diag": "david"
+   },
+   "nbands": -10,
+   "pw": 500,
+   "dw": 5000,
+   "sigma": 0.05,
+   "smearing": "gauss",
+   "spinpol": true,
+   "dipole": {
+    "status": true
+   },
+   "nstep": 99999
+  }
+ }
+}

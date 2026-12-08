@@ -1,0 +1,122 @@
+{
+ "pnCoLThreeMaxDelta": {
+  "band": [
+   0.0,
+   0.1
+  ],
+  "notebook": "05_profiles",
+  "text": "0.05",
+  "value": 0.04719666274730372,
+  "what": "L3 profiles: max rise over the grid"
+ },
+ "pnCoUpperCensored": {
+  "band": [
+   0.8365,
+   0.8375
+  ],
+  "notebook": "05_profiles",
+  "text": "0.837",
+  "value": 0.8372225592325647,
+  "what": "L4 censored upper crossing (eV)"
+ },
+ "pnCoUpperSquared": {
+  "band": [
+   0.8475,
+   0.8485
+  ],
+  "notebook": "05_profiles",
+  "text": "0.848",
+  "value": 0.8476695681706197,
+  "what": "L4 squared-residual upper crossing (eV)"
+ },
+ "pnRwgsHiFree": {
+  "band": [
+   0.9565,
+   0.9575
+  ],
+  "notebook": "05_profiles",
+  "text": "0.957",
+  "value": 0.9571994114663825,
+  "what": "RWGS 95% upper limit, no penalty (eV)"
+ },
+ "pnRwgsHiPenalty": {
+  "band": [
+   0.9565,
+   0.9575
+  ],
+  "notebook": "05_profiles",
+  "text": "0.957",
+  "value": 0.9573316480209062,
+  "what": "RWGS 95% upper limit, penalty (eV)"
+ },
+ "pnRwgsHighSideGap": {
+  "band": [
+   0.0,
+   0.05
+  ],
+  "notebook": "05_profiles",
+  "text": "0.03",
+  "value": 0.0316828356127985,
+  "what": "max |penalty - no penalty| objective, 0.955 <= Ea_R5 <= 0.975"
+ },
+ "pnRwgsLoFree": {
+  "band": [
+   0.9325,
+   0.9335
+  ],
+  "notebook": "05_profiles",
+  "text": "0.933",
+  "value": 0.9330445681671847,
+  "what": "RWGS 95% lower limit, no penalty (eV)"
+ },
+ "pnRwgsLoFreeBracketHi": {
+  "band": [
+   0.9345,
+   0.9355
+  ],
+  "notebook": "05_profiles",
+  "text": "0.935",
+  "value": 0.935,
+  "what": "no-penalty lower limit: nearest point inside, an upper bound on the profile (eV)"
+ },
+ "pnRwgsLoFreeBracketLo": {
+  "band": [
+   0.9245,
+   0.9255
+  ],
+  "notebook": "05_profiles",
+  "text": "0.925",
+  "value": 0.925,
+  "what": "no-penalty lower limit: nearest converged point outside (eV)"
+ },
+ "pnRwgsLoPenalty": {
+  "band": [
+   0.9405,
+   0.9415
+  ],
+  "notebook": "05_profiles",
+  "text": "0.941",
+  "value": 0.9409312577876714,
+  "what": "RWGS 95% lower limit, penalty (eV)"
+ },
+ "pnRwgsWidthFree": {
+  "band": [
+   0.0233,
+   0.0243
+  ],
+  "notebook": "05_profiles",
+  "text": "0.024",
+  "value": 0.024154843299197815,
+  "what": "RWGS interval width, no penalty (eV)"
+ },
+ "pnRwgsWidthPenalty": {
+  "band": [
+   0.016,
+   0.017
+  ],
+  "notebook": "05_profiles",
+  "text": "0.016",
+  "value": 0.016400390233234807,
+  "what": "RWGS interval width, penalty (eV)"
+ }
+}

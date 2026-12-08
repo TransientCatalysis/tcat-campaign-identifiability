@@ -1,0 +1,132 @@
+{
+ "pnDataBandSigma": {
+  "band": [
+   0.0095,
+   0.0105
+  ],
+  "notebook": "01_synthetic",
+  "text": "0.01",
+  "value": 0.01,
+  "what": "E9 band amplitude sigma (absorbance)"
+ },
+ "pnDataConvArchEightHundred": {
+  "band": [
+   35.5,
+   36.5
+  ],
+  "notebook": "01_synthetic",
+  "text": "36",
+  "value": 36.063943917977035,
+  "what": "RWGS archived CO2 conversion at 20 g, 800 K (%)"
+ },
+ "pnDataConvArchSevenEighty": {
+  "band": [
+   33.5,
+   34.5
+  ],
+  "notebook": "01_synthetic",
+  "text": "34",
+  "value": 33.987259749073054,
+  "what": "RWGS archived CO2 conversion at 20 g, 780 K (%)"
+ },
+ "pnDataConvArchSevenFifty": {
+  "band": [
+   27.5,
+   28.5
+  ],
+  "notebook": "01_synthetic",
+  "text": "28",
+  "value": 28.428593625399866,
+  "what": "RWGS archived CO2 conversion at 20 g, 750 K (%)"
+ },
+ "pnDataConvArchSevenHundred": {
+  "band": [
+   11.5,
+   12.5
+  ],
+  "notebook": "01_synthetic",
+  "text": "12",
+  "value": 11.8951409790645,
+  "what": "RWGS archived CO2 conversion at 20 g, 700 K (%)"
+ },
+ "pnDataConvArchSevenThirty": {
+  "band": [
+   21.5,
+   22.5
+  ],
+  "notebook": "01_synthetic",
+  "text": "22",
+  "value": 22.043130984933303,
+  "what": "RWGS archived CO2 conversion at 20 g, 730 K (%)"
+ },
+ "pnDataConvRegenEightHundred": {
+  "band": [
+   33.5,
+   34.5
+  ],
+  "notebook": "01_synthetic",
+  "text": "34",
+  "value": 34.357005409175635,
+  "what": "RWGS regenerated CO2 conversion at 20 g, 800 K (%)"
+ },
+ "pnDataConvRegenSevenEighty": {
+  "band": [
+   30.5,
+   31.5
+  ],
+  "notebook": "01_synthetic",
+  "text": "31",
+  "value": 30.757893445930595,
+  "what": "RWGS regenerated CO2 conversion at 20 g, 780 K (%)"
+ },
+ "pnDataConvRegenSevenFifty": {
+  "band": [
+   23.5,
+   24.5
+  ],
+  "notebook": "01_synthetic",
+  "text": "24",
+  "value": 23.67701752121929,
+  "what": "RWGS regenerated CO2 conversion at 20 g, 750 K (%)"
+ },
+ "pnDataConvRegenSevenHundred": {
+  "band": [
+   10.5,
+   11.5
+  ],
+  "notebook": "01_synthetic",
+  "text": "11",
+  "value": 11.108686268347457,
+  "what": "RWGS regenerated CO2 conversion at 20 g, 700 K (%)"
+ },
+ "pnDataConvRegenSevenThirty": {
+  "band": [
+   17.5,
+   18.5
+  ],
+  "notebook": "01_synthetic",
+  "text": "18",
+  "value": 18.379826713723123,
+  "what": "RWGS regenerated CO2 conversion at 20 g, 730 K (%)"
+ },
+ "pnDataEFourCOArchived": {
+  "band": [
+   0.1125,
+   0.1135
+  ],
+  "notebook": "01_synthetic",
+  "text": "0.113",
+  "value": 0.11268571808018524,
+  "what": "E4 archived CO mole fraction at 3.5 g"
+ },
+ "pnDataEFourCORegen": {
+  "band": [
+   1.625,
+   1.635
+  ],
+  "notebook": "01_synthetic",
+  "text": "1.63",
+  "value": 1.632044405244402,
+  "what": "E4 regenerated CO mole fraction at 3.5 g (x1e-10)"
+ }
+}

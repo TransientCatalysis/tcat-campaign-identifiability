@@ -1,0 +1,682 @@
+{
+ "pnMechCoDEOne": {
+  "band": [
+   -0.225,
+   -0.215
+  ],
+  "notebook": "00_mechanisms",
+  "text": "-0.22",
+  "value": -0.223,
+  "what": "CO-ox R1 Delta E (eV)"
+ },
+ "pnMechCoDEThree": {
+  "band": [
+   -1.585,
+   -1.575
+  ],
+  "notebook": "00_mechanisms",
+  "text": "-1.58",
+  "value": -1.576,
+  "what": "CO-ox R3 Delta E (eV)"
+ },
+ "pnMechCoDETwo": {
+  "band": [
+   -1.295,
+   -1.285
+  ],
+  "notebook": "00_mechanisms",
+  "text": "-1.29",
+  "value": -1.288,
+  "what": "CO-ox R2 Delta E (eV)"
+ },
+ "pnMechCoEafThree": {
+  "band": [
+   0.745,
+   0.755
+  ],
+  "notebook": "00_mechanisms",
+  "text": "0.75",
+  "value": 0.75,
+  "what": "CO-ox R3 forward barrier (eV)"
+ },
+ "pnMechCoEafTwo": {
+  "band": [
+   0.975,
+   0.985
+  ],
+  "notebook": "00_mechanisms",
+  "text": "0.98",
+  "value": 0.981,
+  "what": "CO-ox R2 forward barrier (eV)"
+ },
+ "pnMechCoEarOne": {
+  "band": [
+   0.215,
+   0.225
+  ],
+  "notebook": "00_mechanisms",
+  "text": "0.22",
+  "value": 0.223,
+  "what": "CO-ox R1 reverse (CO desorption) barrier (eV)"
+ },
+ "pnMechCoEarThree": {
+  "band": [
+   2.325,
+   2.335
+  ],
+  "notebook": "00_mechanisms",
+  "text": "2.33",
+  "value": 2.326,
+  "what": "CO-ox R3 reverse barrier (eV)"
+ },
+ "pnMechCoEarTwo": {
+  "band": [
+   2.265,
+   2.275
+  ],
+  "notebook": "00_mechanisms",
+  "text": "2.27",
+  "value": 2.269,
+  "what": "CO-ox R2 reverse barrier (eV)"
+ },
+ "pnMechKRwgsSevenFifty": {
+  "band": [
+   0.2111085,
+   0.2111095
+  ],
+  "notebook": "00_mechanisms",
+  "text": "0.211109",
+  "value": 0.21110857932653643,
+  "what": "model K_RWGS at 750 K"
+ },
+ "pnMechKeqDeltaGEightHundred": {
+  "band": [
+   0.0785,
+   0.0795
+  ],
+  "notebook": "00_mechanisms",
+  "text": "0.079",
+  "value": 0.07875934083018166,
+  "what": "keq_match DeltaG at 800 K"
+ },
+ "pnMechKeqDeltaGSevenEighty": {
+  "band": [
+   0.0865,
+   0.0875
+  ],
+  "notebook": "00_mechanisms",
+  "text": "0.087",
+  "value": 0.08746535730942728,
+  "what": "keq_match DeltaG at 780 K"
+ },
+ "pnMechKeqDeltaGSevenFifty": {
+  "band": [
+   0.1005,
+   0.1015
+  ],
+  "notebook": "00_mechanisms",
+  "text": "0.101",
+  "value": 0.10052438202829572,
+  "what": "keq_match DeltaG at 750 K"
+ },
+ "pnMechKeqDeltaGSevenHundred": {
+  "band": [
+   0.1215,
+   0.1225
+  ],
+  "notebook": "00_mechanisms",
+  "text": "0.122",
+  "value": 0.12228942322640979,
+  "what": "keq_match DeltaG at 700 K"
+ },
+ "pnMechKeqDeltaGSevenThirty": {
+  "band": [
+   0.1085,
+   0.1095
+  ],
+  "notebook": "00_mechanisms",
+  "text": "0.109",
+  "value": 0.10923039850754113,
+  "what": "keq_match DeltaG at 730 K"
+ },
+ "pnMechKeqKcorrEightHundred": {
+  "band": [
+   0.2485,
+   0.2495
+  ],
+  "notebook": "00_mechanisms",
+  "text": "0.249",
+  "value": 0.2485155151955238,
+  "what": "keq_match Kcorr at 800 K"
+ },
+ "pnMechKeqKcorrSevenEighty": {
+  "band": [
+   0.2145,
+   0.2155
+  ],
+  "notebook": "00_mechanisms",
+  "text": "0.215",
+  "value": 0.21460109227625893,
+  "what": "keq_match Kcorr at 780 K"
+ },
+ "pnMechKeqKcorrSevenFifty": {
+  "band": [
+   0.1695,
+   0.1705
+  ],
+  "notebook": "00_mechanisms",
+  "text": "0.170",
+  "value": 0.16969826455631717,
+  "what": "keq_match Kcorr at 750 K"
+ },
+ "pnMechKeqKcorrSevenHundred": {
+  "band": [
+   0.1095,
+   0.1105
+  ],
+  "notebook": "00_mechanisms",
+  "text": "0.110",
+  "value": 0.10973199603594834,
+  "what": "keq_match Kcorr at 700 K"
+ },
+ "pnMechKeqKcorrSevenThirty": {
+  "band": [
+   0.1435,
+   0.1445
+  ],
+  "notebook": "00_mechanisms",
+  "text": "0.144",
+  "value": 0.14356621751626636,
+  "what": "keq_match Kcorr at 730 K"
+ },
+ "pnMechKeqKmodelEightHundred": {
+  "band": [
+   0.3185,
+   0.3195
+  ],
+  "notebook": "00_mechanisms",
+  "text": "0.319",
+  "value": 0.3190347501787182,
+  "what": "keq_match Kmodel at 800 K"
+ },
+ "pnMechKeqKmodelSevenEighty": {
+  "band": [
+   0.2715,
+   0.2725
+  ],
+  "notebook": "00_mechanisms",
+  "text": "0.272",
+  "value": 0.2721849468190168,
+  "what": "keq_match Kmodel at 780 K"
+ },
+ "pnMechKeqKmodelSevenFifty": {
+  "band": [
+   0.2105,
+   0.2115
+  ],
+  "notebook": "00_mechanisms",
+  "text": "0.211",
+  "value": 0.21110857932653643,
+  "what": "keq_match Kmodel at 750 K"
+ },
+ "pnMechKeqKmodelSevenHundred": {
+  "band": [
+   0.1315,
+   0.1325
+  ],
+  "notebook": "00_mechanisms",
+  "text": "0.132",
+  "value": 0.13169063857638885,
+  "what": "keq_match Kmodel at 700 K"
+ },
+ "pnMechKeqKmodelSevenThirty": {
+  "band": [
+   0.1755,
+   0.1765
+  ],
+  "notebook": "00_mechanisms",
+  "text": "0.176",
+  "value": 0.17615482711569255,
+  "what": "keq_match Kmodel at 730 K"
+ },
+ "pnMechKeqKunrecEightHundred": {
+  "band": [
+   1.85,
+   1.95
+  ],
+  "notebook": "00_mechanisms",
+  "text": "1.9",
+  "value": 1.9122186641281815,
+  "what": "keq_match Kunrec at 800 K (mantissa, x1e-5)"
+ },
+ "pnMechKeqKunrecSevenEighty": {
+  "band": [
+   1.35,
+   1.45
+  ],
+  "notebook": "00_mechanisms",
+  "text": "1.4",
+  "value": 1.4472759196218026,
+  "what": "keq_match Kunrec at 780 K (mantissa, x1e-5)"
+ },
+ "pnMechKeqKunrecSevenFifty": {
+  "band": [
+   9.25,
+   9.35
+  ],
+  "notebook": "00_mechanisms",
+  "text": "9.3",
+  "value": 9.267730358364814,
+  "what": "keq_match Kunrec at 750 K (mantissa, x1e-6)"
+ },
+ "pnMechKeqKunrecSevenHundred": {
+  "band": [
+   4.05,
+   4.15
+  ],
+  "notebook": "00_mechanisms",
+  "text": "4.1",
+  "value": 4.050153553193519,
+  "what": "keq_match Kunrec at 700 K (mantissa, x1e-6)"
+ },
+ "pnMechKeqKunrecSevenThirty": {
+  "band": [
+   6.65,
+   6.75
+  ],
+  "notebook": "00_mechanisms",
+  "text": "6.7",
+  "value": 6.746557864868814,
+  "what": "keq_match Kunrec at 730 K (mantissa, x1e-6)"
+ },
+ "pnMechKeqXcorrEightHundred": {
+  "band": [
+   33.25,
+   33.35
+  ],
+  "notebook": "00_mechanisms",
+  "text": "33.3",
+  "value": 33.2671924428119,
+  "what": "keq_match Xcorr at 800 K"
+ },
+ "pnMechKeqXcorrSevenEighty": {
+  "band": [
+   31.65,
+   31.75
+  ],
+  "notebook": "00_mechanisms",
+  "text": "31.7",
+  "value": 31.659005007769917,
+  "what": "keq_match Xcorr at 780 K"
+ },
+ "pnMechKeqXcorrSevenFifty": {
+  "band": [
+   29.15,
+   29.25
+  ],
+  "notebook": "00_mechanisms",
+  "text": "29.2",
+  "value": 29.17568604090347,
+  "what": "keq_match Xcorr at 750 K"
+ },
+ "pnMechKeqXcorrSevenHundred": {
+  "band": [
+   24.85,
+   24.95
+  ],
+  "notebook": "00_mechanisms",
+  "text": "24.9",
+  "value": 24.883091882426204,
+  "what": "keq_match Xcorr at 700 K"
+ },
+ "pnMechKeqXcorrSevenThirty": {
+  "band": [
+   27.45,
+   27.55
+  ],
+  "notebook": "00_mechanisms",
+  "text": "27.5",
+  "value": 27.47849475610826,
+  "what": "keq_match Xcorr at 730 K"
+ },
+ "pnMechKeqXmodelEightHundred": {
+  "band": [
+   36.05,
+   36.15
+  ],
+  "notebook": "00_mechanisms",
+  "text": "36.1",
+  "value": 36.095360537070796,
+  "what": "keq_match Xmodel at 800 K"
+ },
+ "pnMechKeqXmodelSevenEighty": {
+  "band": [
+   34.25,
+   34.35
+  ],
+  "notebook": "00_mechanisms",
+  "text": "34.3",
+  "value": 34.28460623960515,
+  "what": "keq_match Xmodel at 780 K"
+ },
+ "pnMechKeqXmodelSevenFifty": {
+  "band": [
+   31.45,
+   31.55
+  ],
+  "notebook": "00_mechanisms",
+  "text": "31.5",
+  "value": 31.481766789294866,
+  "what": "keq_match Xmodel at 750 K"
+ },
+ "pnMechKeqXmodelSevenHundred": {
+  "band": [
+   26.55,
+   26.65
+  ],
+  "notebook": "00_mechanisms",
+  "text": "26.6",
+  "value": 26.626617171044888,
+  "what": "keq_match Xmodel at 700 K"
+ },
+ "pnMechKeqXmodelSevenThirty": {
+  "band": [
+   29.55,
+   29.65
+  ],
+  "notebook": "00_mechanisms",
+  "text": "29.6",
+  "value": 29.56298184811079,
+  "what": "keq_match Xmodel at 730 K"
+ },
+ "pnMechNistGapMeV": {
+  "band": [
+   16.735,
+   16.745
+  ],
+  "notebook": "00_mechanisms",
+  "text": "16.74",
+  "value": 16.735783283323723,
+  "what": "NIST minus model reaction free energy at 750 K (meV)"
+ },
+ "pnMechPesFreeNet": {
+  "band": [
+   0.1115,
+   0.1125
+  ],
+  "notebook": "00_mechanisms",
+  "text": "+0.112",
+  "value": 0.11227750427527727,
+  "what": "Fig. pes (b) net standard free energy at 723 K (eV)"
+ },
+ "pnMechPesRawNet": {
+  "band": [
+   0.7485,
+   0.7495
+  ],
+  "notebook": "00_mechanisms",
+  "text": "+0.749",
+  "value": 0.7489952571102201,
+  "what": "Fig. pes (a) net electronic energy (eV)"
+ },
+ "pnMechRwgsDEFive": {
+  "band": [
+   -0.695,
+   -0.685
+  ],
+  "notebook": "00_mechanisms",
+  "text": "-0.69",
+  "value": -0.6853673488076311,
+  "what": "RWGS R5 archived Delta E (eV)"
+ },
+ "pnMechRwgsDEFour": {
+  "band": [
+   -0.445,
+   -0.435
+  ],
+  "notebook": "00_mechanisms",
+  "text": "-0.44",
+  "value": -0.4355328885033032,
+  "what": "RWGS R4 archived Delta E (eV)"
+ },
+ "pnMechRwgsDEOne": {
+  "band": [
+   -0.315,
+   -0.305
+  ],
+  "notebook": "00_mechanisms",
+  "text": "-0.31",
+  "value": -0.30895985254028346,
+  "what": "RWGS R1 archived Delta E (eV)"
+ },
+ "pnMechRwgsDESeven": {
+  "band": [
+   0.135,
+   0.145
+  ],
+  "notebook": "00_mechanisms",
+  "text": "+0.14",
+  "value": 0.1398265575262485,
+  "what": "RWGS R7 archived Delta E (eV)"
+ },
+ "pnMechRwgsDESix": {
+  "band": [
+   -0.495,
+   -0.485
+  ],
+  "notebook": "00_mechanisms",
+  "text": "-0.49",
+  "value": -0.48806354658154305,
+  "what": "RWGS R6 archived Delta E (eV)"
+ },
+ "pnMechRwgsDEThree": {
+  "band": [
+   -2.085,
+   -2.075
+  ],
+  "notebook": "00_mechanisms",
+  "text": "-2.08",
+  "value": -2.0845645280060126,
+  "what": "RWGS R3 archived Delta E (eV)"
+ },
+ "pnMechRwgsDETwo": {
+  "band": [
+   -1.135,
+   -1.125
+  ],
+  "notebook": "00_mechanisms",
+  "text": "-1.13",
+  "value": -1.1250119471064757,
+  "what": "RWGS R2 archived Delta E (eV)"
+ },
+ "pnMechRwgsDeltaH": {
+  "band": [
+   0.4265,
+   0.4275
+  ],
+  "notebook": "00_mechanisms",
+  "text": "0.427",
+  "value": 0.42700000000000266,
+  "what": "RWGS reconciled net Delta H (eV)"
+ },
+ "pnMechRwgsDeltaS": {
+  "band": [
+   4.35295,
+   4.35305
+  ],
+  "notebook": "00_mechanisms",
+  "text": "4.3530",
+  "value": 4.353008239622758,
+  "what": "RWGS net Delta S, x1e-4 eV/K (Sec. rwgs_thermo)"
+ },
+ "pnMechRwgsDeltaSShort": {
+  "band": [
+   4.345,
+   4.355
+  ],
+  "notebook": "00_mechanisms",
+  "text": "4.35",
+  "value": 4.353008239622758,
+  "what": "RWGS net Delta S, x1e-4 eV/K (Sec. mechanism)"
+ },
+ "pnMechRwgsDepoison": {
+  "band": [
+   0.645,
+   0.655
+  ],
+  "notebook": "00_mechanisms",
+  "text": "0.65",
+  "value": 0.65,
+  "what": "CO* de-poisoning redistribution (eV)"
+ },
+ "pnMechRwgsEafFive": {
+  "band": [
+   0.945,
+   0.955
+  ],
+  "notebook": "00_mechanisms",
+  "text": "0.95",
+  "value": 0.9518044893100158,
+  "what": "RWGS R5 forward barrier (eV)"
+ },
+ "pnMechRwgsEafSeven": {
+  "band": [
+   1.105,
+   1.115
+  ],
+  "notebook": "00_mechanisms",
+  "text": "1.11",
+  "value": 1.109767348461184,
+  "what": "RWGS R7 forward barrier (eV)"
+ },
+ "pnMechRwgsEafSix": {
+  "band": [
+   0.725,
+   0.735
+  ],
+  "notebook": "00_mechanisms",
+  "text": "0.73",
+  "value": 0.729870152471823,
+  "what": "RWGS R6 forward barrier (eV)"
+ },
+ "pnMechRwgsEarFive": {
+  "band": [
+   1.635,
+   1.645
+  ],
+  "notebook": "00_mechanisms",
+  "text": "1.64",
+  "value": 1.6371718381176468,
+  "what": "RWGS R5 archived reverse barrier (eV)"
+ },
+ "pnMechRwgsEarFour": {
+  "band": [
+   0.435,
+   0.445
+  ],
+  "notebook": "00_mechanisms",
+  "text": "0.44",
+  "value": 0.4355328885033032,
+  "what": "RWGS R4 archived reverse barrier (eV)"
+ },
+ "pnMechRwgsEarOne": {
+  "band": [
+   0.305,
+   0.315
+  ],
+  "notebook": "00_mechanisms",
+  "text": "0.31",
+  "value": 0.30895985254028346,
+  "what": "RWGS R1 archived reverse barrier (eV)"
+ },
+ "pnMechRwgsEarSeven": {
+  "band": [
+   0.965,
+   0.975
+  ],
+  "notebook": "00_mechanisms",
+  "text": "0.97",
+  "value": 0.9699407909349356,
+  "what": "RWGS R7 archived reverse barrier (eV)"
+ },
+ "pnMechRwgsEarSix": {
+  "band": [
+   1.215,
+   1.225
+  ],
+  "notebook": "00_mechanisms",
+  "text": "1.22",
+  "value": 1.217933699053366,
+  "what": "RWGS R6 archived reverse barrier (eV)"
+ },
+ "pnMechRwgsEarThree": {
+  "band": [
+   2.075,
+   2.085
+  ],
+  "notebook": "00_mechanisms",
+  "text": "2.08",
+  "value": 2.0845645280060126,
+  "what": "RWGS R3 archived reverse barrier (eV)"
+ },
+ "pnMechRwgsEarTwo": {
+  "band": [
+   1.125,
+   1.135
+  ],
+  "notebook": "00_mechanisms",
+  "text": "1.13",
+  "value": 1.1250119471064757,
+  "what": "RWGS R2 archived reverse barrier (eV)"
+ },
+ "pnMechRwgsLeftNull": {
+  "band": [
+   4.5,
+   5.5
+  ],
+  "notebook": "00_mechanisms",
+  "text": "5",
+  "value": 5.0,
+  "what": "RWGS dim ker(M^T) = n_a + n_s"
+ },
+ "pnMechRwgsRankM": {
+  "band": [
+   6.5,
+   7.5
+  ],
+  "notebook": "00_mechanisms",
+  "text": "7",
+  "value": 7.0,
+  "what": "RWGS rank(M)"
+ },
+ "pnMechRwgsRecDEFive": {
+  "band": [
+   -0.365,
+   -0.355
+  ],
+  "notebook": "00_mechanisms",
+  "text": "-0.36",
+  "value": -0.3573626059178493,
+  "what": "RWGS reconciled Delta E_5 (eV)"
+ },
+ "pnMechRwgsRecDEThree": {
+  "band": [
+   -1.435,
+   -1.425
+  ],
+  "notebook": "00_mechanisms",
+  "text": "-1.43",
+  "value": -1.4345645280060126,
+  "what": "RWGS reconciled Delta E_3 (eV)"
+ },
+ "pnMechRwgsRecEarFive": {
+  "band": [
+   1.305,
+   1.315
+  ],
+  "notebook": "00_mechanisms",
+  "text": "1.31",
+  "value": 1.3091670952278651,
+  "what": "RWGS reconciled reverse barrier of R5 (eV)"
+ }
+}

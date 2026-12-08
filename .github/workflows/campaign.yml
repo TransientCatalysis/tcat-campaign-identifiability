@@ -1,0 +1,46 @@
+name: campaign
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  campaign:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      OMP_NUM_THREADS: "1"
+    steps:
+      # Pinned to commits, as in the template campaign (tcat-campaign-synth-coox).
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.11"
+
+      - name: Install exactly toolchain.txt
+        # Every tcat line is a public release tag: no credential is needed and none is given.
+        run: |
+          set -euo pipefail
+          python -m pip install --upgrade pip
+          python -m pip install -r toolchain.txt pytest
+
+      - name: Tests
+        run: python -m pytest -q tests
+
+      - name: The committed exhibits ran on the pinned toolchain
+        run: tcat-campaign check .
+
+      - name: Every registered number matches paper_numbers.tex
+        run: python pipeline/export_paper_numbers.py --check
+
+      - name: The fast notebooks execute here, and every claim in them holds
+        run: |
+          set -euo pipefail
+          for b in examples/build_00_*.py examples/build_00a_*.py examples/build_01_*.py; do
+            python "$b"
+          done

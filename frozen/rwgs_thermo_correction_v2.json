@@ -1,0 +1,22 @@
+{
+  "dE_reconciled_eV": [
+    -0.30895985254028346,
+    -1.1250119471064757,
+    -1.4345645280060126,
+    -0.4355328885033032,
+    -0.3573626059178493,
+    -0.48806354658154305,
+    0.1398265575262485
+  ],
+  "dS_eV_per_K": [
+    -0.002215888480074623,
+    -0.0013546147069492666,
+    -0.002049023164222418,
+    -0.001956780846763746,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "depoison_delta_eV": 0.65,
+  "note": "thermo correction v2: overall dG matches real RWGS AND CO* adsorption weakened by delta (R3 +0.65, R5 +0.65; overall unchanged) to de-poison the s-site (referee hardening note). conv(20g,750K)=28.4%, eq=31.5%."
+}

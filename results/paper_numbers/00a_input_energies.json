@@ -1,0 +1,762 @@
+{
+ "pnEnergyBepAgCOTwoSplit": {
+  "band": [
+   1.725,
+   1.735
+  ],
+  "notebook": "00a_input_energies",
+  "text": "1.73",
+  "value": 1.7261462873622075,
+  "what": "Ag(211) Ea R5 (eV)"
+ },
+ "pnEnergyBepAgOHSplit": {
+  "band": [
+   2.135,
+   2.145
+  ],
+  "notebook": "00a_input_energies",
+  "text": "2.14",
+  "value": 2.1444163180237443,
+  "what": "Ag(211) Ea R7 (eV)"
+ },
+ "pnEnergyBepAgWaterSplit": {
+  "band": [
+   1.445,
+   1.455
+  ],
+  "notebook": "00a_input_energies",
+  "text": "1.45",
+  "value": 1.44797359985512,
+  "what": "Ag(211) Ea R6 (eV)"
+ },
+ "pnEnergyBepAuCOTwoSplit": {
+  "band": [
+   1.765,
+   1.775
+  ],
+  "notebook": "00a_input_energies",
+  "text": "1.77",
+  "value": 1.7662607736641074,
+  "what": "Au(211) Ea R5 (eV)"
+ },
+ "pnEnergyBepAuOHSplit": {
+  "band": [
+   2.135,
+   2.145
+  ],
+  "notebook": "00a_input_energies",
+  "text": "2.14",
+  "value": 2.139732392278095,
+  "what": "Au(211) Ea R7 (eV)"
+ },
+ "pnEnergyBepAuWaterSplit": {
+  "band": [
+   1.505,
+   1.515
+  ],
+  "notebook": "00a_input_energies",
+  "text": "1.51",
+  "value": 1.50932423392124,
+  "what": "Au(211) Ea R6 (eV)"
+ },
+ "pnEnergyBepCuCOTwoSplit": {
+  "band": [
+   1.255,
+   1.265
+  ],
+  "notebook": "00a_input_energies",
+  "text": "1.26",
+  "value": 1.258946130653494,
+  "what": "Cu(211) Ea R5 (eV)"
+ },
+ "pnEnergyBepCuOHSplit": {
+  "band": [
+   1.505,
+   1.515
+  ],
+  "notebook": "00a_input_energies",
+  "text": "1.51",
+  "value": 1.5050907172684955,
+  "what": "Cu(211) Ea R7 (eV)"
+ },
+ "pnEnergyBepCuWaterSplit": {
+  "band": [
+   0.875,
+   0.885
+  ],
+  "notebook": "00a_input_energies",
+  "text": "0.88",
+  "value": 0.884813680507336,
+  "what": "Cu(211) Ea R6 (eV)"
+ },
+ "pnEnergyBepPdCOTwoSplit": {
+  "band": [
+   1.165,
+   1.175
+  ],
+  "notebook": "00a_input_energies",
+  "text": "1.17",
+  "value": 1.1738854609359985,
+  "what": "Pd(211) Ea R5 (eV)"
+ },
+ "pnEnergyBepPdOHSplit": {
+  "band": [
+   1.405,
+   1.415
+  ],
+  "notebook": "00a_input_energies",
+  "text": "1.41",
+  "value": 1.4089197179171802,
+  "what": "Pd(211) Ea R7 (eV)"
+ },
+ "pnEnergyBepPdWaterSplit": {
+  "band": [
+   0.945,
+   0.955
+  ],
+  "notebook": "00a_input_energies",
+  "text": "0.95",
+  "value": 0.9494854929655306,
+  "what": "Pd(211) Ea R6 (eV)"
+ },
+ "pnEnergyBepPtCOTwoSplit": {
+  "band": [
+   1.055,
+   1.065
+  ],
+  "notebook": "00a_input_energies",
+  "text": "1.06",
+  "value": 1.0601670365608877,
+  "what": "Pt(211) Ea R5 (eV)"
+ },
+ "pnEnergyBepPtOHSplit": {
+  "band": [
+   1.225,
+   1.235
+  ],
+  "notebook": "00a_input_energies",
+  "text": "1.23",
+  "value": 1.2298946370086,
+  "what": "Pt(211) Ea R7 (eV)"
+ },
+ "pnEnergyBepPtWaterSplit": {
+  "band": [
+   0.955,
+   0.965
+  ],
+  "notebook": "00a_input_energies",
+  "text": "0.96",
+  "value": 0.9606194151437834,
+  "what": "Pt(211) Ea R6 (eV)"
+ },
+ "pnEnergyBepRhCOTwoSplit": {
+  "band": [
+   0.945,
+   0.955
+  ],
+  "notebook": "00a_input_energies",
+  "text": "0.95",
+  "value": 0.9518044893100158,
+  "what": "Rh(211) Ea R5 (eV)"
+ },
+ "pnEnergyBepRhOHSplit": {
+  "band": [
+   1.105,
+   1.115
+  ],
+  "notebook": "00a_input_energies",
+  "text": "1.11",
+  "value": 1.109767348461184,
+  "what": "Rh(211) Ea R7 (eV)"
+ },
+ "pnEnergyBepRhWaterSplit": {
+  "band": [
+   0.725,
+   0.735
+  ],
+  "notebook": "00a_input_energies",
+  "text": "0.73",
+  "value": 0.729870152471823,
+  "what": "Rh(211) Ea R6 (eV)"
+ },
+ "pnEnergyDescAgC": {
+  "band": [
+   1.215,
+   1.225
+  ],
+  "notebook": "00a_input_energies",
+  "text": "1.22",
+  "value": 1.2226402864005925,
+  "what": "Ag(211) E_C* (eV)"
+ },
+ "pnEnergyDescAgO": {
+  "band": [
+   2.625,
+   2.635
+  ],
+  "notebook": "00a_input_energies",
+  "text": "2.63",
+  "value": 2.6305371871526315,
+  "what": "Ag(211) E_O* (eV)"
+ },
+ "pnEnergyDescAuC": {
+  "band": [
+   0.705,
+   0.715
+  ],
+  "notebook": "00a_input_energies",
+  "text": "0.71",
+  "value": 0.7097214575479276,
+  "what": "Au(211) E_C* (eV)"
+ },
+ "pnEnergyDescAuO": {
+  "band": [
+   3.085,
+   3.095
+  ],
+  "notebook": "00a_input_energies",
+  "text": "3.09",
+  "value": 3.0885061273053416,
+  "what": "Au(211) E_O* (eV)"
+ },
+ "pnEnergyDescCuC": {
+  "band": [
+   -0.635,
+   -0.625
+  ],
+  "notebook": "00a_input_energies",
+  "text": "-0.63",
+  "value": -0.6305676068069599,
+  "what": "Cu(211) E_C* (eV)"
+ },
+ "pnEnergyDescCuO": {
+  "band": [
+   1.425,
+   1.435
+  ],
+  "notebook": "00a_input_energies",
+  "text": "1.43",
+  "value": 1.4327988613340845,
+  "what": "Cu(211) E_O* (eV)"
+ },
+ "pnEnergyDescPdC": {
+  "band": [
+   -2.625,
+   -2.615
+  ],
+  "notebook": "00a_input_energies",
+  "text": "-2.62",
+  "value": -2.6244367492428764,
+  "what": "Pd(211) E_C* (eV)"
+ },
+ "pnEnergyDescPdO": {
+  "band": [
+   2.095,
+   2.105
+  ],
+  "notebook": "00a_input_energies",
+  "text": "2.10",
+  "value": 2.097747060670996,
+  "what": "Pd(211) E_O* (eV)"
+ },
+ "pnEnergyDescPtC": {
+  "band": [
+   -1.585,
+   -1.575
+  ],
+  "notebook": "00a_input_energies",
+  "text": "-1.58",
+  "value": -1.5796546554267628,
+  "what": "Pt(211) E_C* (eV)"
+ },
+ "pnEnergyDescPtO": {
+  "band": [
+   1.765,
+   1.775
+  ],
+  "notebook": "00a_input_energies",
+  "text": "1.77",
+  "value": 1.7651660245650809,
+  "what": "Pt(211) E_O* (eV)"
+ },
+ "pnEnergyDescRhC": {
+  "band": [
+   -2.665,
+   -2.655
+  ],
+  "notebook": "00a_input_energies",
+  "text": "-2.66",
+  "value": -2.664678086315763,
+  "what": "Rh(211) E_C* (eV)"
+ },
+ "pnEnergyDescRhO": {
+  "band": [
+   1.085,
+   1.095
+  ],
+  "notebook": "00a_input_energies",
+  "text": "1.09",
+  "value": 1.0902373266603866,
+  "what": "Rh(211) E_O* (eV)"
+ },
+ "pnEnergyDftAgCODes": {
+  "band": [
+   0.355,
+   0.365
+  ],
+  "notebook": "00a_input_energies",
+  "text": "+0.36",
+  "value": 0.36438491006265394,
+  "what": "tbl:dft_energies Ag CODes (eV)"
+ },
+ "pnEnergyDftAgCOTwoAds": {
+  "band": [
+   -0.035,
+   -0.025
+  ],
+  "notebook": "00a_input_energies",
+  "text": "-0.03",
+  "value": -0.026718058914411813,
+  "what": "tbl:dft_energies Ag COTwoAds (eV)"
+ },
+ "pnEnergyDftAgCOTwoSplit": {
+  "band": [
+   2.285,
+   2.295
+  ],
+  "notebook": "00a_input_energies",
+  "text": "+2.29",
+  "value": 2.292870336008491,
+  "what": "tbl:dft_energies Ag COTwoSplit (eV)"
+ },
+ "pnEnergyDftAgHTwoDiss": {
+  "band": [
+   0.375,
+   0.385
+  ],
+  "notebook": "00a_input_energies",
+  "text": "+0.38",
+  "value": 0.380529844567274,
+  "what": "tbl:dft_energies Ag HTwoDiss (eV)"
+ },
+ "pnEnergyDftAgOHForm": {
+  "band": [
+   -1.735,
+   -1.725
+  ],
+  "notebook": "00a_input_energies",
+  "text": "-1.73",
+  "value": -1.7271740507567301,
+  "what": "tbl:dft_energies Ag OHForm (eV)"
+ },
+ "pnEnergyDftAgWaterDes": {
+  "band": [
+   0.185,
+   0.195
+  ],
+  "notebook": "00a_input_energies",
+  "text": "+0.19",
+  "value": 0.18709362473259716,
+  "what": "tbl:dft_energies Ag WaterDes (eV)"
+ },
+ "pnEnergyDftAgWaterForm": {
+  "band": [
+   -0.725,
+   -0.715
+  ],
+  "notebook": "00a_input_energies",
+  "text": "-0.72",
+  "value": -0.721991348604206,
+  "what": "tbl:dft_energies Ag WaterForm (eV)"
+ },
+ "pnEnergyDftAuCODes": {
+  "band": [
+   0.665,
+   0.675
+  ],
+  "notebook": "00a_input_energies",
+  "text": "+0.67",
+  "value": 0.665911190531915,
+  "what": "tbl:dft_energies Au CODes (eV)"
+ },
+ "pnEnergyDftAuCOTwoAds": {
+  "band": [
+   -0.025,
+   -0.015
+  ],
+  "notebook": "00a_input_energies",
+  "text": "-0.02",
+  "value": -0.024561885016737506,
+  "what": "tbl:dft_energies Au COTwoAds (eV)"
+ },
+ "pnEnergyDftAuCOTwoSplit": {
+  "band": [
+   2.445,
+   2.455
+  ],
+  "notebook": "00a_input_energies",
+  "text": "+2.45",
+  "value": 2.447156821785029,
+  "what": "tbl:dft_energies Au COTwoSplit (eV)"
+ },
+ "pnEnergyDftAuHTwoDiss": {
+  "band": [
+   0.015,
+   0.025
+  ],
+  "notebook": "00a_input_energies",
+  "text": "+0.02",
+  "value": 0.01894100791970388,
+  "what": "tbl:dft_energies Au HTwoDiss (eV)"
+ },
+ "pnEnergyDftAuOHForm": {
+  "band": [
+   -1.725,
+   -1.715
+  ],
+  "notebook": "00a_input_energies",
+  "text": "-1.72",
+  "value": -1.7199880214757286,
+  "what": "tbl:dft_energies Au OHForm (eV)"
+ },
+ "pnEnergyDftAuWaterDes": {
+  "band": [
+   0.185,
+   0.195
+  ],
+  "notebook": "00a_input_energies",
+  "text": "+0.19",
+  "value": 0.18690763216386586,
+  "what": "tbl:dft_energies Au WaterDes (eV)"
+ },
+ "pnEnergyDftAuWaterForm": {
+  "band": [
+   -0.835,
+   -0.825
+  ],
+  "notebook": "00a_input_energies",
+  "text": "-0.83",
+  "value": -0.8253714888123795,
+  "what": "tbl:dft_energies Au WaterForm (eV)"
+ },
+ "pnEnergyDftCuCODes": {
+  "band": [
+   0.955,
+   0.965
+  ],
+  "notebook": "00a_input_energies",
+  "text": "+0.96",
+  "value": 0.9626538389129564,
+  "what": "tbl:dft_energies Cu CODes (eV)"
+ },
+ "pnEnergyDftCuCOTwoAds": {
+  "band": [
+   -0.035,
+   -0.025
+  ],
+  "notebook": "00a_input_energies",
+  "text": "-0.03",
+  "value": -0.025801633950322866,
+  "what": "tbl:dft_energies Cu COTwoAds (eV)"
+ },
+ "pnEnergyDftCuCOTwoSplit": {
+  "band": [
+   0.495,
+   0.505
+  ],
+  "notebook": "00a_input_energies",
+  "text": "+0.50",
+  "value": 0.49594665635959245,
+  "what": "tbl:dft_energies Cu COTwoSplit (eV)"
+ },
+ "pnEnergyDftCuHTwoDiss": {
+  "band": [
+   -0.545,
+   -0.535
+  ],
+  "notebook": "00a_input_energies",
+  "text": "-0.54",
+  "value": -0.5402380688888009,
+  "what": "tbl:dft_energies Cu HTwoDiss (eV)"
+ },
+ "pnEnergyDftCuOHForm": {
+  "band": [
+   -0.755,
+   -0.745
+  ],
+  "notebook": "00a_input_energies",
+  "text": "-0.75",
+  "value": -0.7463274838810321,
+  "what": "tbl:dft_energies Cu OHForm (eV)"
+ },
+ "pnEnergyDftCuWaterDes": {
+  "band": [
+   0.375,
+   0.385
+  ],
+  "notebook": "00a_input_energies",
+  "text": "+0.38",
+  "value": 0.37578916160077824,
+  "what": "tbl:dft_energies Cu WaterDes (eV)"
+ },
+ "pnEnergyDftCuWaterForm": {
+  "band": [
+   0.225,
+   0.235
+  ],
+  "notebook": "00a_input_energies",
+  "text": "+0.23",
+  "value": 0.2269727869424969,
+  "what": "tbl:dft_energies Cu WaterForm (eV)"
+ },
+ "pnEnergyDftPdCODes": {
+  "band": [
+   1.965,
+   1.975
+  ],
+  "notebook": "00a_input_energies",
+  "text": "+1.97",
+  "value": 1.9656891623017145,
+  "what": "tbl:dft_energies Pd CODes (eV)"
+ },
+ "pnEnergyDftPdCOTwoAds": {
+  "band": [
+   -0.045,
+   -0.035
+  ],
+  "notebook": "00a_input_energies",
+  "text": "-0.04",
+  "value": -0.03673233599693049,
+  "what": "tbl:dft_energies Pd COTwoAds (eV)"
+ },
+ "pnEnergyDftPdCOTwoSplit": {
+  "band": [
+   0.165,
+   0.175
+  ],
+  "notebook": "00a_input_energies",
+  "text": "+0.17",
+  "value": 0.1687902343692258,
+  "what": "tbl:dft_energies Pd COTwoSplit (eV)"
+ },
+ "pnEnergyDftPdHTwoDiss": {
+  "band": [
+   -1.175,
+   -1.165
+  ],
+  "notebook": "00a_input_energies",
+  "text": "-1.17",
+  "value": -1.1651894629016972,
+  "what": "tbl:dft_energies Pd HTwoDiss (eV)"
+ },
+ "pnEnergyDftPdOHForm": {
+  "band": [
+   -0.605,
+   -0.595
+  ],
+  "notebook": "00a_input_energies",
+  "text": "-0.60",
+  "value": -0.5987829550285824,
+  "what": "tbl:dft_energies Pd OHForm (eV)"
+ },
+ "pnEnergyDftPdWaterDes": {
+  "band": [
+   0.295,
+   0.305
+  ],
+  "notebook": "00a_input_energies",
+  "text": "+0.30",
+  "value": 0.29722438718113153,
+  "what": "tbl:dft_energies Pd WaterDes (eV)"
+ },
+ "pnEnergyDftPdWaterForm": {
+  "band": [
+   0.115,
+   0.125
+  ],
+  "notebook": "00a_input_energies",
+  "text": "+0.12",
+  "value": 0.1179962271853583,
+  "what": "tbl:dft_energies Pd WaterForm (eV)"
+ },
+ "pnEnergyDftPtCODes": {
+  "band": [
+   2.045,
+   2.055
+  ],
+  "notebook": "00a_input_energies",
+  "text": "+2.05",
+  "value": 2.045031824527541,
+  "what": "tbl:dft_energies Pt CODes (eV)"
+ },
+ "pnEnergyDftPtCOTwoAds": {
+  "band": [
+   -0.015,
+   -0.005
+  ],
+  "notebook": "00a_input_energies",
+  "text": "-0.01",
+  "value": -0.01127747904683929,
+  "what": "tbl:dft_energies Pt COTwoAds (eV)"
+ },
+ "pnEnergyDftPtCOTwoSplit": {
+  "band": [
+   -0.275,
+   -0.265
+  ],
+  "notebook": "00a_input_energies",
+  "text": "-0.27",
+  "value": -0.2685883209196618,
+  "what": "tbl:dft_energies Pt COTwoSplit (eV)"
+ },
+ "pnEnergyDftPtHTwoDiss": {
+  "band": [
+   -1.215,
+   -1.205
+  ],
+  "notebook": "00a_input_energies",
+  "text": "-1.21",
+  "value": -1.211242119096358,
+  "what": "tbl:dft_energies Pt HTwoDiss (eV)"
+ },
+ "pnEnergyDftPtOHForm": {
+  "band": [
+   -0.325,
+   -0.315
+  ],
+  "notebook": "00a_input_energies",
+  "text": "-0.32",
+  "value": -0.32412457159080077,
+  "what": "tbl:dft_energies Pt OHForm (eV)"
+ },
+ "pnEnergyDftPtWaterDes": {
+  "band": [
+   0.415,
+   0.425
+  ],
+  "notebook": "00a_input_energies",
+  "text": "+0.42",
+  "value": 0.419961139243469,
+  "what": "tbl:dft_energies Pt WaterDes (eV)"
+ },
+ "pnEnergyDftPtWaterForm": {
+  "band": [
+   0.095,
+   0.105
+  ],
+  "notebook": "00a_input_energies",
+  "text": "+0.10",
+  "value": 0.09923478399286978,
+  "what": "tbl:dft_energies Pt WaterForm (eV)"
+ },
+ "pnEnergyDftRhCODes": {
+  "band": [
+   2.075,
+   2.085
+  ],
+  "notebook": "00a_input_energies",
+  "text": "+2.08",
+  "value": 2.0845645280060126,
+  "what": "tbl:dft_energies Rh CODes (eV)"
+ },
+ "pnEnergyDftRhCOTwoAds": {
+  "band": [
+   -0.315,
+   -0.305
+  ],
+  "notebook": "00a_input_energies",
+  "text": "-0.31",
+  "value": -0.30895985254028346,
+  "what": "tbl:dft_energies Rh COTwoAds (eV)"
+ },
+ "pnEnergyDftRhCOTwoSplit": {
+  "band": [
+   -0.695,
+   -0.685
+  ],
+  "notebook": "00a_input_energies",
+  "text": "-0.69",
+  "value": -0.6853673488076311,
+  "what": "tbl:dft_energies Rh COTwoSplit (eV)"
+ },
+ "pnEnergyDftRhHTwoDiss": {
+  "band": [
+   -1.135,
+   -1.125
+  ],
+  "notebook": "00a_input_energies",
+  "text": "-1.13",
+  "value": -1.1250119471064757,
+  "what": "tbl:dft_energies Rh HTwoDiss (eV)"
+ },
+ "pnEnergyDftRhOHForm": {
+  "band": [
+   -0.145,
+   -0.135
+  ],
+  "notebook": "00a_input_energies",
+  "text": "-0.14",
+  "value": -0.1398265575262485,
+  "what": "tbl:dft_energies Rh OHForm (eV)"
+ },
+ "pnEnergyDftRhWaterDes": {
+  "band": [
+   0.435,
+   0.445
+  ],
+  "notebook": "00a_input_energies",
+  "text": "+0.44",
+  "value": 0.4355328885033032,
+  "what": "tbl:dft_energies Rh WaterDes (eV)"
+ },
+ "pnEnergyDftRhWaterForm": {
+  "band": [
+   0.485,
+   0.495
+  ],
+  "notebook": "00a_input_energies",
+  "text": "+0.49",
+  "value": 0.48806354658154305,
+  "what": "tbl:dft_energies Rh WaterForm (eV)"
+ },
+ "pnEnergyPtCO": {
+  "band": [
+   1.695,
+   1.705
+  ],
+  "notebook": "00a_input_energies",
+  "text": "1.70",
+  "value": 1.7,
+  "what": "Pt(111) CO* coordinate (eV)"
+ },
+ "pnEnergyPtO": {
+  "band": [
+   1.615,
+   1.625
+  ],
+  "notebook": "00a_input_energies",
+  "text": "1.62",
+  "value": 1.62,
+  "what": "Pt(111) O* coordinate (eV)"
+ },
+ "pnEnergyRhECStar": {
+  "band": [
+   -2.6646785,
+   -2.6646775
+  ],
+  "notebook": "00a_input_energies",
+  "text": "-2.664678",
+  "value": -2.664678086315763,
+  "what": "Rh(211) E_C* (eV)"
+ },
+ "pnEnergyRhEOStar": {
+  "band": [
+   1.0902365,
+   1.0902375
+  ],
+  "notebook": "00a_input_energies",
+  "text": "1.090237",
+  "value": 1.0902373266603866,
+  "what": "Rh(211) E_O* (eV)"
+ }
+}

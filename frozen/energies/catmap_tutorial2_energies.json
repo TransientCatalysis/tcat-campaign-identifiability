@@ -1,0 +1,303 @@
+{
+ "source": "SUNCAT-Center/catmap tutorials/2-creating_microkinetic_model/energies.txt @ ed04f9146a787b0e63b6febd96d8fe3b314c251b (CatMAP is GPL-3.0; values transcribed with their literature references)",
+ "convention": "CatMAP formation energies: gas references CO, O2 per the tutorial (see the file's references)",
+ "rows": [
+  {
+   "surface": "None",
+   "site": "gas",
+   "species": "CO2",
+   "formation_energy_eV": 2.45,
+   "frequencies_cm1": [
+    1333,
+    2349,
+    667,
+    667
+   ],
+   "reference": "Angew. Chem. Int. Ed., 47, 4835 (2008)"
+  },
+  {
+   "surface": "None",
+   "site": "gas",
+   "species": "CO",
+   "formation_energy_eV": 2.74,
+   "frequencies_cm1": [
+    2170
+   ],
+   "reference": "Energy Environ. Sci., 3, 1311-1315 (2010)"
+  },
+  {
+   "surface": "None",
+   "site": "gas",
+   "species": "O2",
+   "formation_energy_eV": 5.42,
+   "frequencies_cm1": [
+    1580
+   ],
+   "reference": "Falsig et al (2012)"
+  },
+  {
+   "surface": "Re",
+   "site": "111",
+   "species": "O",
+   "formation_energy_eV": -1.15,
+   "frequencies_cm1": [],
+   "reference": "Falsig et al (2012)"
+  },
+  {
+   "surface": "Ru",
+   "site": "111",
+   "species": "O",
+   "formation_energy_eV": -0.07,
+   "frequencies_cm1": [],
+   "reference": "Falsig et al (2012)"
+  },
+  {
+   "surface": "Co",
+   "site": "111",
+   "species": "O",
+   "formation_energy_eV": 0.15,
+   "frequencies_cm1": [],
+   "reference": "Falsig et al (2012)"
+  },
+  {
+   "surface": "Ni",
+   "site": "111",
+   "species": "O",
+   "formation_energy_eV": 0.35,
+   "frequencies_cm1": [],
+   "reference": "Falsig et al (2012)"
+  },
+  {
+   "surface": "Rh",
+   "site": "111",
+   "species": "O",
+   "formation_energy_eV": 0.55,
+   "frequencies_cm1": [],
+   "reference": "Falsig et al (2012)"
+  },
+  {
+   "surface": "Cu",
+   "site": "111",
+   "species": "O",
+   "formation_energy_eV": 1.07,
+   "frequencies_cm1": [],
+   "reference": "Falsig et al (2012)"
+  },
+  {
+   "surface": "Pd",
+   "site": "111",
+   "species": "O",
+   "formation_energy_eV": 1.55,
+   "frequencies_cm1": [],
+   "reference": "Falsig et al (2012)"
+  },
+  {
+   "surface": "Pt",
+   "site": "111",
+   "species": "O",
+   "formation_energy_eV": 1.62,
+   "frequencies_cm1": [],
+   "reference": "Falsig et al (2012)"
+  },
+  {
+   "surface": "Ag",
+   "site": "111",
+   "species": "O",
+   "formation_energy_eV": 2.05,
+   "frequencies_cm1": [],
+   "reference": "Falsig et al (2012)"
+  },
+  {
+   "surface": "Au",
+   "site": "111",
+   "species": "O",
+   "formation_energy_eV": 2.61,
+   "frequencies_cm1": [],
+   "reference": "Falsig et al (2012)"
+  },
+  {
+   "surface": "Ru",
+   "site": "111",
+   "species": "CO",
+   "formation_energy_eV": 1.3,
+   "frequencies_cm1": [],
+   "reference": "Angew. Chem. Int. Ed., 47, 4835 (2008)"
+  },
+  {
+   "surface": "Rh",
+   "site": "111",
+   "species": "CO",
+   "formation_energy_eV": 1.34,
+   "frequencies_cm1": [],
+   "reference": "Angew. Chem. Int. Ed., 47, 4835 (2008)"
+  },
+  {
+   "surface": "Pd",
+   "site": "111",
+   "species": "CO",
+   "formation_energy_eV": 1.55,
+   "frequencies_cm1": [],
+   "reference": "Angew. Chem. Int. Ed., 47, 4835 (2008)"
+  },
+  {
+   "surface": "Ni",
+   "site": "111",
+   "species": "CO",
+   "formation_energy_eV": 1.63,
+   "frequencies_cm1": [],
+   "reference": "Angew. Chem. Int. Ed., 47, 4835 (2008)"
+  },
+  {
+   "surface": "Pt",
+   "site": "111",
+   "species": "CO",
+   "formation_energy_eV": 1.7,
+   "frequencies_cm1": [],
+   "reference": "Angew. Chem. Int. Ed., 47, 4835 (2008)"
+  },
+  {
+   "surface": "Cu",
+   "site": "111",
+   "species": "CO",
+   "formation_energy_eV": 2.58,
+   "frequencies_cm1": [],
+   "reference": "Angew. Chem. Int. Ed., 47, 4835 (2008)"
+  },
+  {
+   "surface": "Ag",
+   "site": "111",
+   "species": "CO",
+   "formation_energy_eV": 2.99,
+   "frequencies_cm1": [],
+   "reference": "Angew. Chem. Int. Ed., 47, 4835 (2008)"
+  },
+  {
+   "surface": "Au",
+   "site": "111",
+   "species": "CO",
+   "formation_energy_eV": 3.04,
+   "frequencies_cm1": [],
+   "reference": "Angew. Chem. Int. Ed., 47, 4835 (2008)"
+  },
+  {
+   "surface": "Ru",
+   "site": "111",
+   "species": "O-CO",
+   "formation_energy_eV": 2.53,
+   "frequencies_cm1": [],
+   "reference": "Angew. Chem. Int. Ed., 47, 4835 (2008)"
+  },
+  {
+   "surface": "Rh",
+   "site": "111",
+   "species": "O-CO",
+   "formation_energy_eV": 3.1,
+   "frequencies_cm1": [],
+   "reference": "Angew. Chem. Int. Ed., 47, 4835 (2008)"
+  },
+  {
+   "surface": "Ni",
+   "site": "111",
+   "species": "O-CO",
+   "formation_energy_eV": 3.25,
+   "frequencies_cm1": [],
+   "reference": "Angew. Chem. Int. Ed., 47, 4835 (2008)"
+  },
+  {
+   "surface": "Pt",
+   "site": "111",
+   "species": "O-CO",
+   "formation_energy_eV": 4.04,
+   "frequencies_cm1": [],
+   "reference": "Angew. Chem. Int. Ed., 47, 4835 (2008)"
+  },
+  {
+   "surface": "Cu",
+   "site": "111",
+   "species": "O-CO",
+   "formation_energy_eV": 4.18,
+   "frequencies_cm1": [],
+   "reference": "Angew. Chem. Int. Ed., 47, 4835 (2008)"
+  },
+  {
+   "surface": "Pd",
+   "site": "111",
+   "species": "O-CO",
+   "formation_energy_eV": 4.2,
+   "frequencies_cm1": [],
+   "reference": "Angew. Chem. Int. Ed., 47, 4835 (2008)"
+  },
+  {
+   "surface": "Ag",
+   "site": "111",
+   "species": "O-CO",
+   "formation_energy_eV": 5.05,
+   "frequencies_cm1": [],
+   "reference": "Angew. Chem. Int. Ed., 47, 4835 (2008)"
+  },
+  {
+   "surface": "Au",
+   "site": "111",
+   "species": "O-CO",
+   "formation_energy_eV": 5.74,
+   "frequencies_cm1": [],
+   "reference": "Angew. Chem. Int. Ed., 47, 4835 (2008)"
+  },
+  {
+   "surface": "Ag",
+   "site": "111",
+   "species": "O-O",
+   "formation_energy_eV": 5.98,
+   "frequencies_cm1": [],
+   "reference": "Falsig et al (2012)"
+  },
+  {
+   "surface": "Au",
+   "site": "111",
+   "species": "O-O",
+   "formation_energy_eV": 7.22,
+   "frequencies_cm1": [],
+   "reference": "Falsig et al (2012)"
+  },
+  {
+   "surface": "Cu",
+   "site": "111",
+   "species": "O-O",
+   "formation_energy_eV": 4.74,
+   "frequencies_cm1": [],
+   "reference": "Falsig et al (2012)"
+  },
+  {
+   "surface": "Pt",
+   "site": "111",
+   "species": "O-O",
+   "formation_energy_eV": 5.35,
+   "frequencies_cm1": [],
+   "reference": "Falsig et al (2012)"
+  },
+  {
+   "surface": "Rh",
+   "site": "111",
+   "species": "O-O",
+   "formation_energy_eV": 3.79,
+   "frequencies_cm1": [],
+   "reference": "Falsig et al (2012)"
+  },
+  {
+   "surface": "Ru",
+   "site": "111",
+   "species": "O-O",
+   "formation_energy_eV": 3.34,
+   "frequencies_cm1": [],
+   "reference": "Falsig et al (2012)"
+  },
+  {
+   "surface": "Pd",
+   "site": "111",
+   "species": "O-O",
+   "formation_energy_eV": 5.34,
+   "frequencies_cm1": [],
+   "reference": "Falsig et al (2012)"
+  }
+ ]
+}

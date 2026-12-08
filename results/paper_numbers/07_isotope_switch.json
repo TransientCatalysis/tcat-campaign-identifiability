@@ -1,0 +1,422 @@
+{
+ "pnHarrickCovAll": {
+  "band": [
+   246,
+   246
+  ],
+  "notebook": "07_isotope_switch",
+  "text": "246",
+  "value": 246.0,
+  "what": "all three: covered of 256 (each method)"
+ },
+ "pnHarrickCovAllPct": {
+  "band": [
+   96.05,
+   96.15
+  ],
+  "notebook": "07_isotope_switch",
+  "text": "96.1",
+  "value": 96.09375,
+  "what": "all three: coverage (%)"
+ },
+ "pnHarrickCovAllSetTwo": {
+  "band": [
+   242,
+   242
+  ],
+  "notebook": "07_isotope_switch",
+  "text": "242",
+  "value": 242.0,
+  "what": "set 2, all three: covered"
+ },
+ "pnHarrickCovBoth": {
+  "band": [
+   488,
+   488
+  ],
+  "notebook": "07_isotope_switch",
+  "text": "488",
+  "value": 488.0,
+  "what": "both sets, all three: covered of 512"
+ },
+ "pnHarrickCovBothPct": {
+  "band": [
+   95.25,
+   95.35
+  ],
+  "notebook": "07_isotope_switch",
+  "text": "95.3",
+  "value": 95.3125,
+  "what": "both sets: coverage (%)"
+ },
+ "pnHarrickCovLateHess": {
+  "band": [
+   252,
+   252
+  ],
+  "notebook": "07_isotope_switch",
+  "text": "252",
+  "value": 252.0,
+  "what": "late: Hessian covered"
+ },
+ "pnHarrickCovLateJtj": {
+  "band": [
+   251,
+   251
+  ],
+  "notebook": "07_isotope_switch",
+  "text": "251",
+  "value": 251.0,
+  "what": "late: JtJ covered"
+ },
+ "pnHarrickCovLateProf": {
+  "band": [
+   246,
+   246
+  ],
+  "notebook": "07_isotope_switch",
+  "text": "246",
+  "value": 246.0,
+  "what": "late: profile covered"
+ },
+ "pnHarrickHessAllHi": {
+  "band": [
+   0.01575,
+   0.015850000000000003
+  ],
+  "notebook": "07_isotope_switch",
+  "text": "0.0158",
+  "value": 0.01583241825889958,
+  "what": "GC+MS+IR Hessian 95% high"
+ },
+ "pnHarrickHessAllLo": {
+  "band": [
+   0.01285,
+   0.01295
+  ],
+  "notebook": "07_isotope_switch",
+  "text": "0.0129",
+  "value": 0.012857361769927241,
+  "what": "GC+MS+IR Hessian 95% low"
+ },
+ "pnHarrickHessIrHi": {
+  "band": [
+   0.01545,
+   0.01555
+  ],
+  "notebook": "07_isotope_switch",
+  "text": "0.0155",
+  "value": 0.015525949832816447,
+  "what": "GC+IR Hessian 95% high"
+ },
+ "pnHarrickHessIrLo": {
+  "band": [
+   0.008385,
+   0.008395
+  ],
+  "notebook": "07_isotope_switch",
+  "text": "0.00839",
+  "value": 0.008391353406307946,
+  "what": "GC+IR Hessian 95% low"
+ },
+ "pnHarrickHessMsHi": {
+  "band": [
+   0.016649999999999998,
+   0.01675
+  ],
+  "notebook": "07_isotope_switch",
+  "text": "0.0167",
+  "value": 0.01667173343774604,
+  "what": "GC+MS Hessian 95% high"
+ },
+ "pnHarrickHessMsLo": {
+  "band": [
+   0.01315,
+   0.01325
+  ],
+  "notebook": "07_isotope_switch",
+  "text": "0.0132",
+  "value": 0.01324117490463737,
+  "what": "GC+MS Hessian 95% low"
+ },
+ "pnHarrickKAll": {
+  "band": [
+   0.01425,
+   0.01435
+  ],
+  "notebook": "07_isotope_switch",
+  "text": "0.0143",
+  "value": 0.014267555125089704,
+  "what": "GC+MS+IR fitted k_des (s^-1)"
+ },
+ "pnHarrickKIr": {
+  "band": [
+   0.01135,
+   0.01145
+  ],
+  "notebook": "07_isotope_switch",
+  "text": "0.0114",
+  "value": 0.011414189941286705,
+  "what": "GC+IR fitted k_des (s^-1)"
+ },
+ "pnHarrickKMs": {
+  "band": [
+   0.01485,
+   0.01495
+  ],
+  "notebook": "07_isotope_switch",
+  "text": "0.0149",
+  "value": 0.014857770304210741,
+  "what": "GC+MS fitted k_des (s^-1)"
+ },
+ "pnHarrickPathAllHi": {
+  "band": [
+   0.2885,
+   0.2895
+  ],
+  "notebook": "07_isotope_switch",
+  "text": "0.289",
+  "value": 0.28897817434350936,
+  "what": "GC+MS+IR 13CO* at 35 s, high"
+ },
+ "pnHarrickPathAllLo": {
+  "band": [
+   0.2705,
+   0.2715
+  ],
+  "notebook": "07_isotope_switch",
+  "text": "0.271",
+  "value": 0.27068354902393127,
+  "what": "GC+MS+IR 13CO* at 35 s, low"
+ },
+ "pnHarrickPathGcHi": {
+  "band": [
+   0.6125,
+   0.6135
+  ],
+  "notebook": "07_isotope_switch",
+  "text": "0.613",
+  "value": 0.6129545219884369,
+  "what": "GC 13CO* at 35 s, high"
+ },
+ "pnHarrickPathGcLo": {
+  "band": [
+   0.0435,
+   0.0445
+  ],
+  "notebook": "07_isotope_switch",
+  "text": "0.044",
+  "value": 0.04424802438201919,
+  "what": "GC 13CO* at 35 s, low"
+ },
+ "pnHarrickPathIrHi": {
+  "band": [
+   0.2905,
+   0.2915
+  ],
+  "notebook": "07_isotope_switch",
+  "text": "0.291",
+  "value": 0.29067614830118416,
+  "what": "GC+IR 13CO* at 35 s, high"
+ },
+ "pnHarrickPathIrLo": {
+  "band": [
+   0.2375,
+   0.2385
+  ],
+  "notebook": "07_isotope_switch",
+  "text": "0.238",
+  "value": 0.2380683579931759,
+  "what": "GC+IR 13CO* at 35 s, low"
+ },
+ "pnHarrickPathMsHi": {
+  "band": [
+   0.2905,
+   0.2915
+  ],
+  "notebook": "07_isotope_switch",
+  "text": "0.291",
+  "value": 0.2909101808882169,
+  "what": "GC+MS 13CO* at 35 s, high"
+ },
+ "pnHarrickPathMsLo": {
+  "band": [
+   0.2705,
+   0.2715
+  ],
+  "notebook": "07_isotope_switch",
+  "text": "0.271",
+  "value": 0.2712281378815114,
+  "what": "GC+MS 13CO* at 35 s, low"
+ },
+ "pnHarrickPathTruth": {
+  "band": [
+   0.2835,
+   0.2845
+  ],
+  "notebook": "07_isotope_switch",
+  "text": "0.284",
+  "value": 0.2836803505441483,
+  "what": "generating 13CO* at 35 s"
+ },
+ "pnHarrickProfAllHi": {
+  "band": [
+   0.01575,
+   0.015850000000000003
+  ],
+  "notebook": "07_isotope_switch",
+  "text": "0.0158",
+  "value": 0.015811379068096657,
+  "what": "GC+MS+IR profile 95% high"
+ },
+ "pnHarrickProfAllLo": {
+  "band": [
+   0.012750000000000001,
+   0.01285
+  ],
+  "notebook": "07_isotope_switch",
+  "text": "0.0128",
+  "value": 0.012836410753445899,
+  "what": "GC+MS+IR profile 95% low"
+ },
+ "pnHarrickProfIrHi": {
+  "band": [
+   0.01525,
+   0.015349999999999999
+  ],
+  "notebook": "07_isotope_switch",
+  "text": "0.0153",
+  "value": 0.015266620879711217,
+  "what": "GC+IR profile 95% high"
+ },
+ "pnHarrickProfIrLo": {
+  "band": [
+   0.008175,
+   0.008185
+  ],
+  "notebook": "07_isotope_switch",
+  "text": "0.00818",
+  "value": 0.008176054733424334,
+  "what": "GC+IR profile 95% low"
+ },
+ "pnHarrickProfMsHi": {
+  "band": [
+   0.016649999999999998,
+   0.01675
+  ],
+  "notebook": "07_isotope_switch",
+  "text": "0.0167",
+  "value": 0.01665613458820089,
+  "what": "GC+MS profile 95% high"
+ },
+ "pnHarrickProfMsLo": {
+  "band": [
+   0.01315,
+   0.01325
+  ],
+  "notebook": "07_isotope_switch",
+  "text": "0.0132",
+  "value": 0.013224331562272606,
+  "what": "GC+MS profile 95% low"
+ },
+ "pnHarrickRmseAll": {
+  "band": [
+   0.0007415,
+   0.0007425
+  ],
+  "notebook": "07_isotope_switch",
+  "text": "0.000742",
+  "value": 0.0007415119243161713,
+  "what": "RMSE, all three"
+ },
+ "pnHarrickRmseEarly": {
+  "band": [
+   0.003535,
+   0.003545
+  ],
+  "notebook": "07_isotope_switch",
+  "text": "0.00354",
+  "value": 0.003537933760350664,
+  "what": "RMSE, four early spectra"
+ },
+ "pnHarrickRmseEarlySetTwo": {
+  "band": [
+   0.003275,
+   0.003285
+  ],
+  "notebook": "07_isotope_switch",
+  "text": "0.00328",
+  "value": 0.0032789634711858995,
+  "what": "set 2 RMSE, early"
+ },
+ "pnHarrickRmseIr": {
+  "band": [
+   0.002315,
+   0.002325
+  ],
+  "notebook": "07_isotope_switch",
+  "text": "0.00232",
+  "value": 0.002317141321501465,
+  "what": "RMSE, GC + IR"
+ },
+ "pnHarrickRmseLate": {
+  "band": [
+   0.006245,
+   0.006255
+  ],
+  "notebook": "07_isotope_switch",
+  "text": "0.00625",
+  "value": 0.006248310121389578,
+  "what": "RMSE, four late spectra"
+ },
+ "pnHarrickRmseLateSetTwo": {
+  "band": [
+   0.007045,
+   0.007055
+  ],
+  "notebook": "07_isotope_switch",
+  "text": "0.00705",
+  "value": 0.007047767707384004,
+  "what": "set 2 RMSE, late"
+ },
+ "pnHarrickRmseMs": {
+  "band": [
+   0.0008505,
+   0.0008515
+  ],
+  "notebook": "07_isotope_switch",
+  "text": "0.000851",
+  "value": 0.0008508655601863991,
+  "what": "RMSE, GC + MS"
+ },
+ "pnHarrickRmseReduction": {
+  "band": [
+   42.5,
+   43.5
+  ],
+  "notebook": "07_isotope_switch",
+  "text": "43",
+  "value": 43.37775027780065,
+  "what": "early-vs-late RMSE reduction (%)"
+ },
+ "pnHarrickRmseReductionSetTwo": {
+  "band": [
+   52.5,
+   53.5
+  ],
+  "notebook": "07_isotope_switch",
+  "text": "53",
+  "value": 53.47514834022547,
+  "what": "set 2 RMSE reduction (%)"
+ },
+ "pnHarrickTrajRmse": {
+  "band": [
+   0.006225,
+   0.006235
+  ],
+  "notebook": "07_isotope_switch",
+  "text": "0.00623",
+  "value": 0.006230442926380032,
+  "what": "joint-fit surface path RMS error"
+ }
+}

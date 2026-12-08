@@ -1,0 +1,80 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the paper and the repository as below."
+title: "tcat-campaign-identifiability: reproduction campaign for 'Parameter identifiability in inverse microkinetic modeling: a synthetic multimodal benchmark'"
+type: software
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/TransientCatalysis/tcat-campaign-identifiability"
+keywords:
+  - catalysis
+  - microkinetic modeling
+  - identifiability
+  - isotope switch
+authors:
+  - family-names: Gusmão
+    given-names: Gabriel S.
+    affiliation: Georgia Institute of Technology
+  - family-names: Yu
+    given-names: Neung-Kyung
+    affiliation: Georgia Institute of Technology
+  - family-names: Medford
+    given-names: A. J.
+    affiliation: Georgia Institute of Technology
+    orcid: "https://orcid.org/0000-0001-8311-9581"
+preferred-citation:
+  type: article
+  title: "Parameter identifiability in inverse microkinetic modeling: a synthetic multimodal benchmark"
+  authors:
+    - family-names: Gusmão
+      given-names: Gabriel S.
+    - family-names: Yu
+      given-names: Neung-Kyung
+    - family-names: Medford
+      given-names: A. J.
+  status: preprint
+references:
+  - type: software
+    title: "circx: Coupled Integration, Reduction, and Constraints in JAX"
+    authors:
+      - family-names: Gusmão
+        given-names: Gabriel S.
+    version: "0.1.0"
+    doi: 10.5281/zenodo.24916796
+    repository-code: "https://github.com/gusmaogabriels/circx"
+    license: MIT
+  - type: software
+    title: "tcat-kinetics: shared kinetics numerics for the TransientCatalysis tools"
+    authors:
+      - family-names: Medford
+        given-names: A. J.
+    version: "0.2.0"
+    doi: 10.5281/zenodo.24846767
+    repository-code: "https://github.com/TransientCatalysis/tcat-kinetics"
+    license: MIT
+  - type: software
+    title: "tcat-campaign-standard: what a valid campaign is"
+    authors:
+      - family-names: Medford
+        given-names: A. J.
+    version: "0.5.0"
+    doi: 10.5281/zenodo.24846771
+    repository-code: "https://github.com/TransientCatalysis/tcat-campaign-standard"
+    license: MIT
+  - type: software
+    title: "tcat-data-standard: schema and validator for transient-kinetics and operando-spectroscopy datasets"
+    authors:
+      - family-names: Medford
+        given-names: A. J.
+    version: "0.13.0"
+    doi: 10.5281/zenodo.24846763
+    repository-code: "https://github.com/TransientCatalysis/tcat-data-standard"
+    license: MIT
+  - type: software
+    title: "tcat-tool-standard: agentic analysis pipeline for transient kinetics and operando spectroscopy"
+    authors:
+      - family-names: Medford
+        given-names: A. J.
+    version: "0.7.0"
+    doi: 10.5281/zenodo.24846761
+    repository-code: "https://github.com/TransientCatalysis/tcat-tool-standard"
+    license: MIT

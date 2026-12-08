@@ -1,0 +1,382 @@
+{
+ "pnCoFitEEightDeltaNLL": {
+  "band": [
+   0.195,
+   0.205
+  ],
+  "notebook": "03_coox_recovery",
+  "text": "0.20",
+  "value": 0.19618788904401185,
+  "what": "E1+E8 fixed gain: NLL(broad) - NLL(narrow)"
+ },
+ "pnCoFitEEightEOneEaThree": {
+  "band": [
+   0.8005,
+   0.8015
+  ],
+  "notebook": "03_coox_recovery",
+  "text": "0.801",
+  "value": 0.8005756728671813,
+  "what": "E1 alone: Ea3 at the profile minimum (eV)"
+ },
+ "pnCoFitEEightEOneSD": {
+  "band": [
+   0.4905,
+   0.4915
+  ],
+  "notebook": "03_coox_recovery",
+  "text": "0.491",
+  "value": 0.49143869724839295,
+  "what": "E1 alone: local SD of Ea3 (eV)"
+ },
+ "pnCoFitEEightFreeEaThree": {
+  "band": [
+   0.795,
+   0.805
+  ],
+  "notebook": "03_coox_recovery",
+  "text": "0.80",
+  "value": 0.7969093199209494,
+  "what": "E1+E8 free gain: Ea3 (eV)"
+ },
+ "pnCoFitEEightFreeSD": {
+  "band": [
+   0.445,
+   0.455
+  ],
+  "notebook": "03_coox_recovery",
+  "text": "0.45",
+  "value": 0.4500101866182483,
+  "what": "E1+E8 free gain: local SD (eV)"
+ },
+ "pnCoFitEEightGain": {
+  "band": [
+   1.00175,
+   1.00185
+  ],
+  "notebook": "03_coox_recovery",
+  "text": "1.0018",
+  "value": 1.0018321189588062,
+  "what": "gain that maps the narrow-mode spectrum onto the broad one"
+ },
+ "pnCoFitEEightGainSigma": {
+  "band": [
+   0.00115,
+   0.00125
+  ],
+  "notebook": "03_coox_recovery",
+  "text": "0.0012",
+  "value": 0.0012196282714954654,
+  "what": "max spectral difference after that gain (sigma)"
+ },
+ "pnCoFitEEightHighEaThree": {
+  "band": [
+   1.0995,
+   1.1005
+  ],
+  "notebook": "03_coox_recovery",
+  "text": "1.100",
+  "value": 1.100352960129173,
+  "what": "E1+E8 fixed gain: narrow mode Ea3 (eV)"
+ },
+ "pnCoFitEEightHighSD": {
+  "band": [
+   0.0535,
+   0.0545
+  ],
+  "notebook": "03_coox_recovery",
+  "text": "0.054",
+  "value": 0.054071054839698,
+  "what": "E1+E8 fixed gain: narrow-mode local SD (eV)"
+ },
+ "pnCoFitEEightLowEaThree": {
+  "band": [
+   0.805,
+   0.815
+  ],
+  "notebook": "03_coox_recovery",
+  "text": "0.81",
+  "value": 0.8093045403693373,
+  "what": "E1+E8 fixed gain: broad mode Ea3 (eV)"
+ },
+ "pnCoFitEEightLowSD": {
+  "band": [
+   0.645,
+   0.655
+  ],
+  "notebook": "03_coox_recovery",
+  "text": "0.65",
+  "value": 0.6502429117840013,
+  "what": "E1+E8 fixed gain: broad-mode local SD (eV)"
+ },
+ "pnCoFitEOneChiSq": {
+  "band": [
+   17.205,
+   17.215
+  ],
+  "notebook": "03_coox_recovery",
+  "text": "17.21",
+  "value": 17.20539141598917,
+  "what": "E1 (L1) chi2 at the converged MAP"
+ },
+ "pnCoFitEOneN": {
+  "band": [
+   30,
+   30
+  ],
+  "notebook": "03_coox_recovery",
+  "text": "30",
+  "value": 30.0,
+  "what": "E1 readings"
+ },
+ "pnCoFitEaTwoMultiT": {
+  "band": [
+   1.0185,
+   1.0195
+  ],
+  "notebook": "03_coox_recovery",
+  "text": "1.019",
+  "value": 1.0191629237757582,
+  "what": "L3/L4 fitted Ea2 (eV)"
+ },
+ "pnCoFitEyringAnalytic": {
+  "band": [
+   0.04275,
+   0.04285
+  ],
+  "notebook": "03_coox_recovery",
+  "text": "0.0428",
+  "value": 0.04279884490318805,
+  "what": "analytic Arrhenius-vs-Eyring barrier shift, 450/550 K (eV)"
+ },
+ "pnCoFitEyringOffset": {
+  "band": [
+   0.0375,
+   0.0385
+  ],
+  "notebook": "03_coox_recovery",
+  "text": "0.038",
+  "value": 0.03816292377575825,
+  "what": "L3/L4 Ea2 minus generating value (eV)"
+ },
+ "pnCoFitLFourChi": {
+  "band": [
+   0.9805,
+   0.9815
+  ],
+  "notebook": "03_coox_recovery",
+  "text": "0.981",
+  "value": 0.9812443326652136,
+  "what": "L4 mean chi2/N"
+ },
+ "pnCoFitLFourDEaThree": {
+  "band": [
+   0.0715,
+   0.0725
+  ],
+  "notebook": "03_coox_recovery",
+  "text": "0.072",
+  "value": 0.07197114638174854,
+  "what": "L4 mean |dEa3| (eV)"
+ },
+ "pnCoFitLFourDEaThreeSD": {
+  "band": [
+   0.0855,
+   0.0865
+  ],
+  "notebook": "03_coox_recovery",
+  "text": "0.086",
+  "value": 0.08589593395382174,
+  "what": "L4 SD |dEa3| (eV)"
+ },
+ "pnCoFitLFourDEaTwo": {
+  "band": [
+   0.0381635,
+   0.0381645
+  ],
+  "notebook": "03_coox_recovery",
+  "text": "0.038164",
+  "value": 0.03816407558419177,
+  "what": "L4 mean |dEa2| (eV)"
+ },
+ "pnCoFitLFourDEaTwoSD": {
+  "band": [
+   2.5e-06,
+   3.5e-06
+  ],
+  "notebook": "03_coox_recovery",
+  "text": "0.000003",
+  "value": 2.975926434886571e-06,
+  "what": "L4 SD |dEa2| (eV)"
+ },
+ "pnCoFitLFourEaThreeMove": {
+  "band": [
+   0.1765,
+   0.1775
+  ],
+  "notebook": "03_coox_recovery",
+  "text": "0.177",
+  "value": 0.17727968349056056,
+  "what": "L4: largest Ea3 move from its prior-centred start (eV)"
+ },
+ "pnCoFitLFourReturned": {
+  "band": [
+   5,
+   5
+  ],
+  "notebook": "03_coox_recovery",
+  "text": "5",
+  "value": 5.0,
+  "what": "L4: fits returned (of 5)"
+ },
+ "pnCoFitLOneChi": {
+  "band": [
+   0.5735,
+   0.5745
+  ],
+  "notebook": "03_coox_recovery",
+  "text": "0.574",
+  "value": 0.5735130471996389,
+  "what": "L1 mean chi2/N"
+ },
+ "pnCoFitLOneDEaThree": {
+  "band": [
+   0.1335,
+   0.1345
+  ],
+  "notebook": "03_coox_recovery",
+  "text": "0.134",
+  "value": 0.1344036055723396,
+  "what": "L1 mean |dEa3| (eV)"
+ },
+ "pnCoFitLOneDEaThreeSD": {
+  "band": [
+   0.0715,
+   0.0725
+  ],
+  "notebook": "03_coox_recovery",
+  "text": "0.072",
+  "value": 0.07176814878359894,
+  "what": "L1 SD |dEa3| (eV)"
+ },
+ "pnCoFitLOneDEaTwo": {
+  "band": [
+   0.0105,
+   0.0115
+  ],
+  "notebook": "03_coox_recovery",
+  "text": "0.011",
+  "value": 0.011344064657320052,
+  "what": "L1 mean |dEa2| (eV)"
+ },
+ "pnCoFitLOneDEaTwoSD": {
+  "band": [
+   0.0125,
+   0.0135
+  ],
+  "notebook": "03_coox_recovery",
+  "text": "0.013",
+  "value": 0.013176523164566911,
+  "what": "L1 SD |dEa2| (eV)"
+ },
+ "pnCoFitLOneReturned": {
+  "band": [
+   5,
+   5
+  ],
+  "notebook": "03_coox_recovery",
+  "text": "5",
+  "value": 5.0,
+  "what": "L1: fits returned (of 5)"
+ },
+ "pnCoFitLThreeChi": {
+  "band": [
+   1.0255,
+   1.0265
+  ],
+  "notebook": "03_coox_recovery",
+  "text": "1.026",
+  "value": 1.0261697899905804,
+  "what": "L3 mean chi2/N"
+ },
+ "pnCoFitLThreeDEaThree": {
+  "band": [
+   0.1335,
+   0.1345
+  ],
+  "notebook": "03_coox_recovery",
+  "text": "0.134",
+  "value": 0.13414858381350883,
+  "what": "L3 mean |dEa3| (eV)"
+ },
+ "pnCoFitLThreeDEaThreeSD": {
+  "band": [
+   0.0705,
+   0.0715
+  ],
+  "notebook": "03_coox_recovery",
+  "text": "0.071",
+  "value": 0.07106677729875367,
+  "what": "L3 SD |dEa3| (eV)"
+ },
+ "pnCoFitLThreeDEaTwo": {
+  "band": [
+   0.038155,
+   0.038165
+  ],
+  "notebook": "03_coox_recovery",
+  "text": "0.03816",
+  "value": 0.03816177196732486,
+  "what": "L3 mean |dEa2| (eV)"
+ },
+ "pnCoFitLThreeDEaTwoSD": {
+  "band": [
+   5e-06,
+   1.5e-05
+  ],
+  "notebook": "03_coox_recovery",
+  "text": "0.00001",
+  "value": 6.878767914004012e-06,
+  "what": "L3 SD |dEa2| (eV)"
+ },
+ "pnCoFitLThreeReturned": {
+  "band": [
+   5,
+   5
+  ],
+  "notebook": "03_coox_recovery",
+  "text": "5",
+  "value": 5.0,
+  "what": "L3: fits returned (of 5)"
+ },
+ "pnEEightInventoryPct": {
+  "band": [
+   0.38,
+   0.39
+  ],
+  "notebook": "03_coox_recovery",
+  "text": "0.385",
+  "value": 0.3846198380096143,
+  "what": "E8 surface CO inventory as % of gas CO holdup"
+ },
+ "pnEEightThetaCO": {
+  "band": [
+   98.8,
+   99.0
+  ],
+  "notebook": "03_coox_recovery",
+  "text": "98.9",
+  "value": 98.87515602447259,
+  "what": "E8 steady CO* coverage at 500 K (%)"
+ },
+ "pnEEightWashoutSigma": {
+  "band": [
+   0.07,
+   0.08
+  ],
+  "notebook": "03_coox_recovery",
+  "text": "0.074",
+  "value": 0.07379577380519642,
+  "what": "E8 largest absorbance difference from ideal washout (sigma)"
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "task": "dot test (directional FD-JVP vs AD-VJP) on the IFT-adjoint CO-ox PFR forward (pssh_xl_adjoint at the PSSH node)",
+ "scope": "W <= 70 g (data contract: post-exhaustion W=100 plateau excluded; its adjoint shows the documented post-front pathology, |dx/dEa| ~ 1e227 vs O(1) in-contract)",
+ "h_fd": 0.001,
+ "n_pairs": 8,
+ "pairs": [
+  {
+   "seed": 0,
+   "vjp_side": 0.7087228289344065,
+   "jvp_side": 0.7095982885836072,
+   "rel_diff": 0.0012337397979751625
+  },
+  {
+   "seed": 1,
+   "vjp_side": -0.44946991318617113,
+   "jvp_side": -0.4494784700737886,
+   "rel_diff": 1.9037369278372062e-05
+  },
+  {
+   "seed": 2,
+   "vjp_side": 3.3697290933993953,
+   "jvp_side": 3.3815674209841244,
+   "rel_diff": 0.0035008403237111485
+  },
+  {
+   "seed": 3,
+   "vjp_side": -4.511676746391777,
+   "jvp_side": -4.5444644520254425,
+   "rel_diff": 0.007214866785689539
+  },
+  {
+   "seed": 4,
+   "vjp_side": -3.6163024487059063,
+   "jvp_side": -3.6582194025954333,
+   "rel_diff": 0.011458294125220524
+  },
+  {
+   "seed": 5,
+   "vjp_side": 0.48463011942091716,
+   "jvp_side": 0.487194363423156,
+   "rel_diff": 0.005263287498282533
+  },
+  {
+   "seed": 6,
+   "vjp_side": 11.762045330650425,
+   "jvp_side": 11.895022313444219,
+   "rel_diff": 0.011179212555448369
+  },
+  {
+   "seed": 7,
+   "vjp_side": -1.5306490748223316,
+   "jvp_side": -1.551049047176789,
+   "rel_diff": 0.013152370901222865
+  }
+ ],
+ "max_rel_diff": 0.013152370901222865,
+ "median_rel_diff": 0.006239077141986036
+}
