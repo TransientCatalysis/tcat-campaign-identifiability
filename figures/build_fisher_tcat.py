@@ -21,7 +21,7 @@ from matplotlib.ticker import LogFormatterMathtext
 import numpy as np
 
 INPUT = "results/fim_coox_v3.json"
-SHA256 = "39dbad2c8e0b77a163f7c0f110c002eb5551ee85a4272f7ab6053c362afdd470"
+SHA256 = "5228a3767558557cbcbaef9b20fb8e6950bdb60f81bdb043c59c4bcd426a76b9"
 
 
 def read(campaign):

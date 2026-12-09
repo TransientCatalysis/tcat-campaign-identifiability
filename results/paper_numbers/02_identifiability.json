@@ -1,13 +1,13 @@
 {
- "pnFimCondMant": {
+ "pnFimCovWeakPct": {
   "band": [
-   6.555,
-   6.565
+   55.0,
+   70.0
   ],
   "notebook": "02_identifiability",
-  "text": "6.56",
-  "value": 6.557876703762416,
-  "what": "eight-design condition number (x1e13)"
+  "text": "62",
+  "value": 62.191056257320334,
+  "what": "increase of the weak eigenvalue from coverage readings at the gas conditions (%)"
  },
  "pnFimCrossPLean": {
   "band": [
@@ -49,54 +49,64 @@
   "value": 0.9888203203720107,
   "what": "CO coverage at p_CO = 0.5 bar, 500 K"
  },
- "pnFimGasStrongMant": {
+ "pnFimEOneStrongPct": {
   "band": [
-   6.045,
-   6.055
+   65.5,
+   66.8
   ],
   "notebook": "02_identifiability",
-  "text": "6.05",
-  "value": 6.052997199412231,
-  "what": "500 K gas design alone: strong eigenvalue (x1e7 eV^-2)"
+  "text": "66",
+  "value": 66.2740231997681,
+  "what": "E1 share of the strong eigenvalue (%)"
  },
- "pnFimGasWeakMant": {
+ "pnFimSpanDecades": {
   "band": [
-   9.075,
-   9.085
+   11.15,
+   11.35
   ],
   "notebook": "02_identifiability",
-  "text": "9.08",
-  "value": 9.083569586095935,
-  "what": "500 K gas design alone: weak eigenvalue (x1e-7 eV^-2)"
+  "text": "11",
+  "value": 11.256917703290185,
+  "what": "decades between the strong and weak eigenvalues"
  },
- "pnFimMixMant": {
+ "pnFimStrongExp": {
   "band": [
-   1.95,
-   2.05
+   8,
+   8
   ],
   "notebook": "02_identifiability",
-  "text": "2.0",
-  "value": 1.9567964955590709,
-  "what": "Ea3 component of the stiff eigenvector (x1e-6)"
+  "text": "8",
+  "value": 8.0,
+  "what": "E1+E2+E4 gas sum: strong eigenvalue exponent"
  },
  "pnFimStrongMant": {
   "band": [
-   6.045,
-   6.055
+   3.295,
+   3.305
   ],
   "notebook": "02_identifiability",
-  "text": "6.05",
-  "value": 6.053344432497375,
-  "what": "eight-design sum: strong eigenvalue (x1e7 eV^-2)"
+  "text": "3.30",
+  "value": 3.297599176074326,
+  "what": "E1+E2+E4 gas sum: strong eigenvalue mantissa (eV^-2)"
+ },
+ "pnFimWeakExp": {
+  "band": [
+   -3,
+   -3
+  ],
+  "notebook": "02_identifiability",
+  "text": "-3",
+  "value": -3.0,
+  "what": "E1+E2+E4 gas sum: weak eigenvalue exponent"
  },
  "pnFimWeakMant": {
   "band": [
-   9.225,
-   9.235
+   1.75,
+   1.95
   ],
   "notebook": "02_identifiability",
-  "text": "9.23",
-  "value": 9.230646908967383,
-  "what": "eight-design sum: weak eigenvalue (x1e-7 eV^-2)"
+  "text": "1.8",
+  "value": 1.8250726739345757,
+  "what": "E1+E2+E4 gas sum: weak eigenvalue mantissa (eV^-2)"
  }
 }

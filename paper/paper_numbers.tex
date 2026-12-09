@@ -165,16 +165,17 @@
 \newcommand{\pnDataEFourCORegen}{1.63} % E4 regenerated CO mole fraction at 3.5 g (x1e-10)
 
 % --- 02_identifiability
-\newcommand{\pnFimCondMant}{6.56} % eight-design condition number (x1e13)
+\newcommand{\pnFimCovWeakPct}{62} % increase of the weak eigenvalue from coverage readings at the gas conditions (%)
 \newcommand{\pnFimCrossPLean}{0.0307} % grid pressure nearest 0.03 bar (bar)
 \newcommand{\pnFimCrossPMaxSens}{0.003} % pressure of largest |dtheta/dEa2| (bar)
 \newcommand{\pnFimCrossThetaLean}{0.844} % CO coverage at the grid point nearest 0.03 bar
 \newcommand{\pnFimCrossThetaRich}{0.989} % CO coverage at p_CO = 0.5 bar, 500 K
-\newcommand{\pnFimGasStrongMant}{6.05} % 500 K gas design alone: strong eigenvalue (x1e7 eV^-2)
-\newcommand{\pnFimGasWeakMant}{9.08} % 500 K gas design alone: weak eigenvalue (x1e-7 eV^-2)
-\newcommand{\pnFimMixMant}{2.0} % Ea3 component of the stiff eigenvector (x1e-6)
-\newcommand{\pnFimStrongMant}{6.05} % eight-design sum: strong eigenvalue (x1e7 eV^-2)
-\newcommand{\pnFimWeakMant}{9.23} % eight-design sum: weak eigenvalue (x1e-7 eV^-2)
+\newcommand{\pnFimEOneStrongPct}{66} % E1 share of the strong eigenvalue (%)
+\newcommand{\pnFimSpanDecades}{11} % decades between the strong and weak eigenvalues
+\newcommand{\pnFimStrongExp}{8} % E1+E2+E4 gas sum: strong eigenvalue exponent
+\newcommand{\pnFimStrongMant}{3.30} % E1+E2+E4 gas sum: strong eigenvalue mantissa (eV^-2)
+\newcommand{\pnFimWeakExp}{-3} % E1+E2+E4 gas sum: weak eigenvalue exponent
+\newcommand{\pnFimWeakMant}{1.8} % E1+E2+E4 gas sum: weak eigenvalue mantissa (eV^-2)
 
 % --- 03_coox_recovery
 \newcommand{\pnCoFitEEightDeltaNLL}{0.20} % E1+E8 fixed gain: NLL(broad) - NLL(narrow)

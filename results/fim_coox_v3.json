@@ -1,162 +1,174 @@
 {
- "protocol": "Fig. identifiability: local Fisher information for (Ea2, Ea3) of CO oxidation.\n\nDesigns and noise follow the archived scripts/fisher_information.py (the \"May 26 execution\"):\neight PFR designs at the generating parameters (Eyring prefactor at each T, Ea1 frozen):\n  GC (27 readings: 9 loadings 1..100 g x 3 gases, sigma 0.005):\n     50:50 at 450, 500, 700 K; lean CO (3% CO / 97% O2) at 450, 500 K\n  coverage (3 outlet fractions at 100 g, sigma 0.02):\n     lean CO at 450, 500 K; 50:50 at 500 K\nChanged (numerical method): TCAT forward; Jacobian by central differences (h = 1e-5 eV) on a\nconverged Radau solve, instead of reverse-mode AD through the fixed-step Euler adapter.\nAlso reports the 550 K front-loading comparison quoted in Sec. res_netrates (see front_loading).\n",
+ "protocol": "Fig. identifiability: local Fisher information for (Ea2, Ea3) of CO oxidation.\n\nDesigns are the paper's gas experiments (Table experiments), with the paper's noise law:\n  E1  500 K PFR, W = 0 (inlet), 1, 2, 5, 10, 20, 30, 50, 70, 100 g\n  E2  450 K PFR, W = 1, 2, 5, 10, 20, 30, 50, 70, 100 g\n  E4  550 K PFR, W = 0.25 ... 4 g (ten loadings near the CO depletion front)\n  gas readings: outlet CO, O2, CO2, sigma = max(0.01 |y|, 1e-4) at the noise-free values;\n  equimolar feed, Eyring prefactor at each T, Ea1 frozen, parameters (Ea2, Ea3) at C.EA_TRUE.\nCoverage readings at the gas-experiment conditions (same loadings): band amplitudes\n1.0 theta_CO* and 0.8 theta_O* at each outlet, sigma 0.01, reported separately so that the\npaper can state how much they change the weak direction. FIM_sum is the gas-only sum.\nJacobian by central differences (H = 1e-5 eV) on a converged Radau solve; the step check\nrepeats the sums at 1e-4 and 1e-6 eV.\n\nUntil 2026-12-09 this script used the eight archived designs of scripts/fisher_information.py\n(50:50 at 450/500/700 K, 3% CO feed, constant sigma); see docs/rebuild-log.md.\nCold runtime: about 1 minute.\n",
+ "H": 1e-05,
  "designs": {
-  "5050_GC_500K": {
+  "E1": {
    "FIM": [
     [
-     60529971.99389052,
-     118.45086192471426
+     218545164.29792872,
+     406.8221648728199
     ],
     [
-     118.45086192471426,
-     0.00023270437847542258
+     406.8221648728199,
+     0.0007722685581779101
     ]
    ],
    "eig": [
-    9.083569586095935e-07,
-    60529971.99412231
+    1.4968462504332377e-05,
+    218545164.29868603
+   ],
+   "readings": 30
+  },
+  "E2": {
+   "FIM": [
+    [
+     5343402.634955624,
+     1.1846859248680395
+    ],
+    [
+     1.1846859248680395,
+     2.6409445276316105e-07
+    ]
+   ],
+   "eig": [
+    1.4377082762095792e-09,
+    5343402.634955887
+   ],
+   "readings": 27
+  },
+  "E4": {
+   "FIM": [
+    [
+     105871350.67077579,
+     707.3445549532115
+    ],
+    [
+     707.3445549532115,
+     0.004825008086426882
+    ]
+   ],
+   "eig": [
+    9.91184453444457e-05,
+    105871350.67550167
+   ],
+   "readings": 30
+  }
+ },
+ "coverage": {
+  "E1": {
+   "FIM": [
+    [
+     76821.62378117598,
+     -1.6329699126798995
+    ],
+    [
+     -1.6329699126798995,
+     9.312388080746297e-05
+    ]
+   ],
+   "eig": [
+    5.841242058968523e-05,
+    76821.62381588743
    ]
   },
-  "5050_GC_700K": {
+  "E2": {
    "FIM": [
     [
-     2.110511070257308e-15,
-     -2.1632045135357428e-16
+     0.04917104199254505,
+     -0.0001253831206340371
     ],
     [
-     -2.1632045135357428e-16,
-     2.218671295934095e-17
+     -0.0001253831206340371,
+     1.0654333242342264e-06
     ]
    ],
    "eig": [
-    1.4425788708440118e-20,
-    2.1326833574279407e-15
+    7.457092605565006e-07,
+    0.04917136171660873
    ]
   },
-  "leanCO_GC_450K": {
+  "E4": {
    "FIM": [
     [
-     2.230464392296965e-13,
-     -9.321483728094893e-13
+     30688.11704711205,
+     -3.284104727327294
     ],
     [
-     -9.321483728094893e-13,
-     4.38242231839384e-12
+     -3.284104727327294,
+     0.0010064342595041903
     ]
    ],
    "eig": [
-    2.3698943594820702e-14,
-    4.581769814028716e-12
-   ]
-  },
-  "leanCO_GC_500K": {
-   "FIM": [
-    [
-     1.8585777682004037e-13,
-     -3.901199583187011e-13
-    ],
-    [
-     -3.901199583187011e-13,
-     8.207024074927932e-13
-    ]
-   ],
-   "eig": [
-    3.382385072190421e-16,
-    1.0062219458056145e-12
-   ]
-  },
-  "leanCO_COV_450K": {
-   "FIM": [
-    [
-     6.469645498943855e-14,
-     1.6576569627085518e-11
-    ],
-    [
-     1.6576569627085518e-11,
-     4.247259925547277e-09
-    ]
-   ],
-   "eig": [
-    3.3323257666329806e-28,
-    4.2473246220022664e-09
-   ]
-  },
-  "leanCO_COV_500K": {
-   "FIM": [
-    [
-     1.1680198530553512e-48,
-     -3.4058754276504214e-47
-    ],
-    [
-     -3.4058754276504214e-47,
-     9.93132727866675e-46
-    ]
-   ],
-   "eig": [
-    -1.9419436804097233e-64,
-    9.943007477197304e-46
-   ]
-  },
-  "5050_GC_450K": {
-   "FIM": [
-    [
-     3472.3308514529613,
-     0.000769794270636981
-    ],
-    [
-     0.000769794270636981,
-     1.7159383468252813e-10
-    ]
-   ],
-   "eig": [
-    9.352066725960307e-13,
-    3472.330851453132
-   ]
-  },
-  "5050_COV_500K": {
-   "FIM": [
-    [
-     2.603857284811543e-17,
-     1.0014835710813623e-17
-    ],
-    [
-     1.0014835710813623e-17,
-     3.851859888774471e-18
-    ]
-   ],
-   "eig": [
-    1.31170790430441e-33,
-    2.98904327368899e-17
+    0.0006549840850379559,
+    30688.117398562223
    ]
   }
  },
  "FIM_sum": [
   [
-   60533444.32474197,
-   118.45163171900015
+   329759917.6036601,
+   1115.3514057508994
   ],
   [
-   118.45163171900015,
-   0.0002327088025323336
+   1115.3514057508994,
+   0.0055975407390575545
   ]
  ],
  "eig_sum": [
-  9.230646908967382e-07,
-  60533444.32497375
+  0.0018250726739345757,
+  329759917.6074326
  ],
  "eigvec_sum": [
   [
-   1.9567964955590707e-06,
-   -0.9999999999980855
+   3.3823134535448258e-06,
+   -0.9999999999942801
   ],
   [
-   -0.9999999999980855,
-   -1.9567964955590707e-06
+   -0.9999999999942801,
+   -3.3823134535448258e-06
   ]
  ],
- "cond_sum": 65578767037624.16,
+ "cond_sum": 180683170767.39798,
  "sd_from_inverse": [
-  0.0020407633373023216,
-  1040.8398961137316
- ]
+  9.644053640182738e-05,
+  23.407763379549916
+ ],
+ "FIM_with_coverage": [
+  [
+   329867427.3936594,
+   1110.4342057277715
+  ],
+  [
+   1110.4342057277715,
+   0.006698164312693442
+  ]
+ ],
+ "eig_with_coverage": [
+  0.002960104647318208,
+  329867427.39739746
+ ],
+ "eigvec_with_coverage": [
+  [
+   3.366304501493769e-06,
+   -0.9999999999943341
+  ],
+  [
+   -0.9999999999943341,
+   -3.366304501493769e-06
+  ]
+ ],
+ "step_check": {
+  "1e-04": [
+   0.0018294790395369034,
+   329839972.78130984
+  ],
+  "1e-05": [
+   0.0018250726739345757,
+   329759917.6074326
+  ],
+  "1e-06": [
+   0.00186863154454152,
+   329759095.28051066
+  ]
+ }
 }
