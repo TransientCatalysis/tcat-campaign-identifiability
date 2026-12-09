@@ -20,7 +20,7 @@ from pathlib import Path
 import matplotlib
 
 matplotlib.use("Agg")
-from figure_style import WIDTH, apply_style
+from figure_style import WIDTH, apply_style, check_pin
 import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
 import numpy as np
@@ -35,8 +35,7 @@ CO, OXYGEN, GRAY = "#205b7a", "#af542e", "#47494b"
 
 def _read(campaign, name):
     raw = (Path(campaign) / name).read_bytes()
-    if hashlib.sha256(raw).hexdigest() != INPUTS[name]:
-        raise ValueError(f"Unexpected digest for {name}")
+    check_pin(raw, INPUTS[name], name)
     return json.loads(raw)
 
 

@@ -38,9 +38,26 @@ jobs:
       - name: Every registered number matches paper_numbers.tex
         run: python pipeline/export_paper_numbers.py --check
 
-      - name: The fast notebooks execute here, and every claim in them holds
+      - name: Every notebook executes here, and every claim in it holds
+        # About 5 min in all: the expensive results are committed. Claim bands that compare a
+        # live recomputation with a stored result are set at the cross-machine level.
         run: |
-          set -euo pipefail
-          for b in examples/build_00_*.py examples/build_00a_*.py examples/build_01_*.py; do
-            python "$b"
+          set -uo pipefail
+          failed=""
+          for b in examples/build_0*.py; do
+            echo "::group::$b"
+            python "$b" || failed="$failed $b"
+            echo "::endgroup::"
           done
+          if [ -n "$failed" ]; then echo "::error::notebooks failed:$failed"; exit 1; fi
+
+      - name: Keep the partial outputs of any failed notebook
+        if: failure()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: failed-notebooks
+          path: examples/*.failed.ipynb
+          if-no-files-found: ignore
+
+      - name: The rebuilt notebooks left every registered number unchanged
+        run: python pipeline/export_paper_numbers.py --check

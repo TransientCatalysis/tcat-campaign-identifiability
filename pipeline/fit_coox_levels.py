@@ -10,7 +10,14 @@ here each start is driven to a converged MAP by scipy least_squares (trust-regio
 finite-difference Jacobian), with the convergence status recorded.
 
 Levels: L1 = E1; L3 = E2 + E4; L4 = L3 + E9 (450, 500 K). L2 (E1 + E8) is held: see E8 note.
-Usage: python fit_coox_levels.py [--levels L1,L3,L4] [--seeds 5] [--procs 8]
+Usage: python fit_coox_levels.py [--levels L1,L3,L4] [--seeds 5] [--procs 8] [--out PATH] [--fresh]
+Cost: about 60-70 min on 4 cores for all 15 fits (3 levels x 5 starts).
+Resume: fits already in the checkpoint (PATH with suffix .jsonl, committed for the default
+PATH) are reused, not rerun. To rerun from scratch, pass a new --out path or --fresh.
+Success: a fit counts ("ok") only if scipy reports a positive status AND it left its start
+(more than MIN_NFEV evaluations) AND it fits the data (chi2/N below MAX_CHI2_PER_N). The stop
+criterion is recorded in "stop" (gtol = gradient test met; ftol/xtol = stopped on step or
+objective change, which on a flat direction need not be a minimum).
 """
 import argparse
 import json
@@ -23,6 +30,10 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
+
+MIN_NFEV = 20          # a start that stops within this many evaluations never left its start
+MAX_CHI2_PER_N = 10.0  # the noise level gives chi2/N ~ 1; anything above 10 is not a fit
+STOPS = {1: "gtol", 2: "ftol", 3: "xtol", 4: "ftol+xtol"}
 
 LEVELS = {"L1": ["E1"], "L3": ["E2", "E4"], "L4": ["E2", "E4", "E9_450", "E9_500"]}
 
@@ -82,7 +93,9 @@ def fit_one(job):
                "logA_fit": r.x[:3].tolist(), "abs_dEa": np.abs(r.x[3:] - C.EA_TRUE).tolist(),
                "chi2": chi2, "n_points": n, "chi2_per_N": chi2 / n, "objective": float(np.sum(res ** 2)),
                "status": int(r.status), "message": r.message, "nfev": int(r.nfev),
-               "optimality": float(r.optimality), "forward_failures": n_fail[0], "wall_s": time.time() - t0, "ok": bool(r.status > 0)}
+               "optimality": float(r.optimality), "forward_failures": n_fail[0], "wall_s": time.time() - t0,
+               "stop": STOPS.get(int(r.status), "other"),
+               "ok": bool(r.status > 0 and r.nfev > MIN_NFEV and chi2 / n < MAX_CHI2_PER_N)}
     except Exception as exc:  # recorded, never silently dropped
         rec = {"level": level, "seed": seed, "Ea_init": Ea_init.tolist(), "ok": False, "error": repr(exc),
                "wall_s": time.time() - t0}
@@ -96,13 +109,17 @@ def main():
     ap.add_argument("--seeds", type=int, default=5)
     ap.add_argument("--procs", type=int, default=8)
     ap.add_argument("--out", default=str(ROOT / "results" / "coox_levels_v3.json"))
+    ap.add_argument("--fresh", action="store_true", help="ignore and overwrite the checkpoint")
     a = ap.parse_args()
     jsonl = Path(a.out).with_suffix(".jsonl")
-    done = [json.loads(l) for l in open(jsonl)] if jsonl.exists() else []
+    done = [json.loads(l) for l in open(jsonl)] if jsonl.exists() and not a.fresh else []
     have = {(r["level"], r["seed"]) for r in done}
     jobs = [(lv, s) for lv in a.levels.split(",") for s in range(a.seeds) if (lv, s) not in have]
+    if done:
+        print(f"resuming from {jsonl}: {len(done)} fit(s) reused, {len(jobs)} to run. "
+              "Pass --fresh or a new --out to rerun them.", file=sys.stderr, flush=True)
     recs = list(done)
-    with get_context("spawn").Pool(a.procs) as pool, open(jsonl, "a") as fh:
+    with get_context("spawn").Pool(a.procs) as pool, open(jsonl, "w" if a.fresh else "a") as fh:
         for rec in pool.imap_unordered(fit_one, jobs, chunksize=1):
             fh.write(json.dumps(rec) + "\n"); fh.flush()
             recs.append(rec)

@@ -1,6 +1,6 @@
 # Everything this campaign imports, one pip requirement per line.
 # The tcat lines pin public release tags, each archived on Zenodo with a DOI (see CITATION.cff).
-# Checked cold 2026-12-07: a fresh venv from this file rebuilds all 11 notebooks with every
+# Checked cold 2026-12-07: a fresh venv from this file rebuilds all 10 notebooks with every
 # claim passing, paper_numbers.tex unchanged and figures pixel-identical. The pre-release pins
 # (tcat-kinetics 38e6791 -> public twin 195b826, tcat-campaign-standard d5effb7) gave the same.
 # 2026-12-08: the RWGS rates moved onto tcat-kinetics' multi-site support, released as tcat-kinetics v0.3.0

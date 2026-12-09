@@ -130,24 +130,36 @@ that the local curvature along R3 is essentially zero; it is not a barrier inter
 ### Live check: recompute all eight designs
 
 `fim_coox.jac` evaluates the Jacobian with the TCAT forward. Recomputing every design
-reproduces the stored matrices.
+reproduces the stored matrices. Designs whose readings barely respond to either barrier
+(CO already consumed at the first loading, or an empty surface) have matrices many orders of
+magnitude below the 500 K gas design. Their finite differences are dominated by rounding and
+differ between machines by a large fraction of their own size, so each design is compared
+on the scale of the summed matrix, which is what the paper uses. The weak eigenvalue of the
+sum is itself a finite-difference quantity (see the step test below) and is compared at the
+three figures the paper prints.
 """)
 
 nb.code("""
 t = time.time()
 F_live = np.zeros((2, 2))
-worst = 0.0
+scale = np.abs(np.asarray(fim["FIM_sum"])).max()
+rows = []
 for name, feed, T, kind in fim_coox.DESIGNS:
     J = fim_coox.jac(feed, T, kind)
     F = J.T @ J / fim_coox.SIG[kind] ** 2
     F_live += F
     stored = np.asarray(fim["designs"][name]["FIM"])
-    worst = max(worst, float(np.abs(F - stored).max() / max(np.abs(stored).max(), 1e-300)))
+    rows.append((name, float(np.abs(stored).max()),
+                 float(np.abs(F - stored).max() / max(np.abs(stored).max(), 1e-300)),
+                 float(np.abs(F - stored).max() / scale)))
 ev_live = np.linalg.eigvalsh(F_live)
-print(f"eight designs in {time.time() - t:.0f} s; worst relative entry difference {worst:.1e}")
+print(f"eight designs in {time.time() - t:.0f} s")
+print(pd.DataFrame(rows, columns=["design", "max |F| stored", "diff / own max", "diff / max of sum"]).to_string(index=False))
 print(f"live eigenvalues {ev_live[1]:.6e}, {ev_live[0]:.6e}")
-assert worst < 1e-6
-np.testing.assert_allclose(ev_live, fim["eig_sum"], rtol=1e-6)
+worst = max(r[3] for r in rows)
+P.claim("live per-design FIMs match the stored ones (relative to the summed FIM)", worst, 0.0, 1e-6)
+P.claim("live weak eigenvalue of the sum matches the stored one (rel)", abs(ev_live[0] / fim["eig_sum"][0] - 1), 0.0, 1e-3)
+P.claim("live strong eigenvalue of the sum matches the stored one (rel)", abs(ev_live[1] / fim["eig_sum"][1] - 1), 0.0, 1e-6)
 """)
 
 nb.md("""
@@ -174,14 +186,16 @@ for h, e in weak.items():
     print(f"h = {h:.0e} eV: strong {e[1]:.5e}, weak {e[0]:.4e}")
 spread = max(e[0] for e in weak.values()) / min(e[0] for e in weak.values())
 print(f"weak eigenvalue varies by a factor {spread:.3f} over two decades of step size")
-P.claim("weak eigenvalue stable within 10% for h = 1e-6..1e-4", spread, 1.0, 1.1)
+P.claim("weak eigenvalue within a factor of 2 for h = 1e-6..1e-4", spread, 1.0, 2.0)
 """)
 
 nb.md("""
-The weak eigenvalue moves by a few per cent over two decades of step size, so its order of
-magnitude ($\\sim10^{-6}$ eV$^{-2}$) is a property of the design, not of the difference step.
-Its third digit is not; the printed $9.23\\times10^{-7}$ and the condition number belong to
-$h = 10^{-5}$ eV.
+The weak eigenvalue stays near $10^{-6}$ eV$^{-2}$ over two decades of step size, so its
+order of magnitude is a property of the design, not of the difference step. Its digits are
+not. At $h = 10^{-6}$ eV rounding starts to dominate and the result depends on the machine:
+within a few per cent of the $h = 10^{-5}$ value on Apple arm64, but about 1.5 times larger
+on Linux x86. The printed $9.23\\times10^{-7}$ and the condition number belong to
+$h = 10^{-5}$ eV and are known to tens of per cent, not to three figures.
 
 Now the numbers the paper prints. The eigenvalues are registered as mantissas (the paper
 writes the power of ten), with bands from the printed precision.

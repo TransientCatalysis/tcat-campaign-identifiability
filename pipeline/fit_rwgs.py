@@ -9,7 +9,10 @@ Protocol kept from the archived refit_rwgs_v2.py:
         data block scaled to the mean chi2 per point; with the Eyring prior
         (w = 1e-2 on mean(((ln A - ln A_true)/0.3)^2)) and without.
 Changed: the forward (campaign RWGS forward, fixed site capacities, adaptive extent integration).
-Usage: python fit_rwgs.py [--procs 8]
+Usage: python fit_rwgs.py [--procs 8] [--out PATH] [--fresh]
+Cost: about 1-2 h on 8 processes.
+Resume: fits already in the checkpoint (PATH with suffix .jsonl, committed for the default
+PATH) are reused, not rerun. To rerun from scratch, pass a new --out path or --fresh.
 """
 import argparse
 import json
@@ -117,11 +120,18 @@ def fit3_job(job):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--procs", type=int, default=8)
+    ap.add_argument("--out", default=str(ROOT / "results" / "rwgs_fits_v3.json"))
+    ap.add_argument("--fresh", action="store_true", help="ignore and overwrite the checkpoint")
     a = ap.parse_args()
     R, mk, data = _ctx()
     temps = list(data["per_T"])
-    ck = ROOT / "results" / "rwgs_fits_v3.jsonl"
-    done = [json.loads(l) for l in open(ck)] if ck.exists() else []
+    ck = Path(a.out).with_suffix(".jsonl")
+    done = [json.loads(l) for l in open(ck)] if ck.exists() and not a.fresh else []
+    if a.fresh and ck.exists():
+        ck.unlink()
+    if done:
+        print(f"resuming from {ck}: {len(done)} fit(s) reused. Pass --fresh or a new --out to rerun them.",
+              file=sys.stderr, flush=True)
 
     def run(pool, fn, jobs, key):
         have = [r for r in done if r.get("stage") == key]
@@ -159,7 +169,7 @@ def main():
     lnk_err = np.abs(np.array([np.array(r["lf_fit"])[FIT] - lf_true(mk, float(r["T"]))[FIT] for r in f1]))
     summ["fit1"] = {"max_abs_dlnk": lnk_err.max(0).tolist(), "mean_abs_dEa_equiv": np.abs(f1_err).mean(0).tolist()}
     json.dump({"protocol": __doc__, "fit1": f1, "fit2": f2, "fit3": f3, "summary": summ},
-              open(ROOT / "results" / "rwgs_fits_v3.json", "w"), indent=1)
+              open(a.out, "w"), indent=1)
     print(json.dumps(summ, indent=1))
 
 

@@ -18,7 +18,7 @@ from pathlib import Path
 import matplotlib
 
 matplotlib.use("Agg")
-from figure_style import WIDTH, apply_style  # noqa: E402
+from figure_style import WIDTH, apply_style, check_pin  # noqa: E402
 import matplotlib.pyplot as plt  # noqa: E402
 from matplotlib.lines import Line2D  # noqa: E402
 import matplotlib.ticker as ticker  # noqa: E402
@@ -33,8 +33,7 @@ GAS_STYLES = ("-", "--", "-.")
 
 def read(campaign, name="results/coox_data_v3.json"):
     raw = (Path(campaign) / name).read_bytes()
-    if hashlib.sha256(raw).hexdigest() != INPUTS[name]:
-        raise ValueError(f"Unexpected SHA-256 for {name}")
+    check_pin(raw, INPUTS[name], name)
     return json.loads(raw)
 
 
