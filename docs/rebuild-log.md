@@ -205,3 +205,16 @@ result; each docstring states what is kept from the archive and what changed) ·
 (outputs) · `frozen/` (archived inputs from rxnlab 7ea461c + `tcat_500K_truth.json` from circx-dev
 12a65df, with `SHA256SUMS`). Environment: Python 3.11, JAX 0.10.2, NumPy 2.4.6, SciPy 1.17.1,
 tcat-kinetics 38e6791 (TransientCatalysis, private).
+
+## 2026-12-09: Fig. identifiability on the paper's experiments
+
+An external reproduction test found that `pipeline/fim_coox.py` used the eight archived designs
+of `scripts/fisher_information.py` (50:50 at 450/500/700 K, a 3% CO feed, constant sigma 0.005/0.02),
+not the experiments the paper describes. It now evaluates E1 (500 K), E2 (450 K) and E4 (550 K)
+with the paper's noise law, plus coverage readings at the same conditions reported separately.
+Effect: eigenvalues 3.30e8 and 1.8e-3 eV^-2 (span about 11 decades, was about 14); the strong
+direction is still R2 and the weak one R3; the weak eigenvalue is stable to 2.4% over steps
+1e-6..1e-4 eV (the archived set varied by up to 1.5x). The 500 K data alone no longer give both
+eigenvalues (E1 supplies 66% of the strong one; the sum's weak eigenvalue is about 120x E1's).
+Coverage readings at the gas conditions raise the weak eigenvalue by 62% and leave its direction
+unchanged.
