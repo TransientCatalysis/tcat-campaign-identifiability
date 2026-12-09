@@ -11,23 +11,23 @@
  },
  "pnCoUpperCensored": {
   "band": [
-   0.8365,
-   0.8375
+   0.8375,
+   0.8395
   ],
   "notebook": "05_profiles",
-  "text": "0.837",
-  "value": 0.8372225592325647,
-  "what": "L4 censored upper crossing (eV)"
+  "text": "0.838",
+  "value": 0.83840183200944,
+  "what": "L4 censored upper crossing, refined to 0.001 eV (eV)"
  },
  "pnCoUpperSquared": {
   "band": [
-   0.8475,
-   0.8485
+   0.8515,
+   0.8535
   ],
   "notebook": "05_profiles",
-  "text": "0.848",
-  "value": 0.8476695681706197,
-  "what": "L4 squared-residual upper crossing (eV)"
+  "text": "0.852",
+  "value": 0.8524142181782626,
+  "what": "L4 squared-residual upper crossing, refined to 0.001 eV (eV)"
  },
  "pnRwgsHiFree": {
   "band": [
