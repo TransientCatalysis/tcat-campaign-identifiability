@@ -186,14 +186,16 @@ for h, e in weak.items():
     print(f"h = {h:.0e} eV: strong {e[1]:.5e}, weak {e[0]:.4e}")
 spread = max(e[0] for e in weak.values()) / min(e[0] for e in weak.values())
 print(f"weak eigenvalue varies by a factor {spread:.3f} over two decades of step size")
-P.claim("weak eigenvalue stable within 10% for h = 1e-6..1e-4", spread, 1.0, 1.1)
+P.claim("weak eigenvalue within a factor of 2 for h = 1e-6..1e-4", spread, 1.0, 2.0)
 """)
 
 nb.md("""
-The weak eigenvalue moves by a few per cent over two decades of step size, so its order of
-magnitude ($\\sim10^{-6}$ eV$^{-2}$) is a property of the design, not of the difference step.
-Its third digit is not; the printed $9.23\\times10^{-7}$ and the condition number belong to
-$h = 10^{-5}$ eV.
+The weak eigenvalue stays near $10^{-6}$ eV$^{-2}$ over two decades of step size, so its
+order of magnitude is a property of the design, not of the difference step. Its digits are
+not. At $h = 10^{-6}$ eV rounding starts to dominate and the result depends on the machine:
+within a few per cent of the $h = 10^{-5}$ value on Apple arm64, but about 1.5 times larger
+on Linux x86. The printed $9.23\\times10^{-7}$ and the condition number belong to
+$h = 10^{-5}$ eV and are known to tens of per cent, not to three figures.
 
 Now the numbers the paper prints. The eigenvalues are registered as mantissas (the paper
 writes the power of ten), with bands from the printed precision.
