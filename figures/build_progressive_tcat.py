@@ -18,7 +18,7 @@ from pathlib import Path
 
 import matplotlib
 matplotlib.use('Agg')
-from figure_style import WIDTH, apply_style
+from figure_style import WIDTH, apply_style, check_pin
 import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
 import numpy as np
@@ -38,8 +38,7 @@ def digest(data):
 
 def read(campaign, path):
     raw = (campaign / path).read_bytes()
-    if digest(raw) != INPUTS[path]:
-        raise ValueError(f'SHA-256 mismatch for {path}')
+    check_pin(raw, INPUTS[path], path)
     if path.endswith('.jsonl'):
         return [json.loads(line) for line in raw.splitlines()]
     return json.loads(raw)

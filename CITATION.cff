@@ -47,8 +47,8 @@ references:
     authors:
       - family-names: Medford
         given-names: A. J.
-    version: "0.2.0"
-    doi: 10.5281/zenodo.24846767
+    version: "0.3.0"
+    doi: 10.5281/zenodo.24984126
     repository-code: "https://github.com/TransientCatalysis/tcat-kinetics"
     license: MIT
   - type: software
@@ -65,8 +65,8 @@ references:
     authors:
       - family-names: Medford
         given-names: A. J.
-    version: "0.13.0"
-    doi: 10.5281/zenodo.24846763
+    version: "0.14.0"
+    doi: 10.5281/zenodo.24983878
     repository-code: "https://github.com/TransientCatalysis/tcat-data-standard"
     license: MIT
   - type: software

@@ -20,7 +20,7 @@ The paper typesets its numbers from `paper/paper_numbers.tex` and copies its fig
 |---|---|---|
 | [`00_mechanisms`](examples/00_mechanisms.ipynb) | Mechanism tables 1–2; SI Fig. S1, Table S3, stoichiometric rank | ~10 s |
 | [`00a_input_energies`](examples/00a_input_energies.ipynb) | SI Tables S1–S2; provenance of the generating energies | ~10 s |
-| [`01_synthetic`](examples/01_synthetic.ipynb) | Fig. 1 (CO-oxidation data); SI Fig. S2 (RWGS data); replay of the fixed noise draws | ~15 s |
+| [`01_synthetic`](examples/01_synthetic.ipynb) | Fig. 1 (CO-oxidation data, `figures/build_synthetic_tcat.py`); SI Fig. S2 (RWGS data, `figures/build_rwgs_capacities_tcat.py --single`); replay of the fixed noise draws | ~15 s |
 | [`02_identifiability`](examples/02_identifiability.ipynb) | Fig. 2 (Fisher information); Fig. 5 (coverage vs CO pressure) | ~1 min |
 | [`03_coox_recovery`](examples/03_coox_recovery.ipynb) | Table 5, Fig. 3a; 500 K isotope-switch fits (SI §S5) | ~15 s |
 | [`04_rwgs_recovery`](examples/04_rwgs_recovery.ipynb) | Table 6, Fig. 3b | ~15 s |
@@ -53,10 +53,39 @@ python examples/build_01_synthetic.py            # rebuild one notebook
 python pipeline/export_paper_numbers.py --check  # every registered number matches paper_numbers.tex
 ```
 
-To rerun a pipeline stage from scratch, run its script, then rebuild the notebook that reads
-it. Each script's docstring states its cost. For example:
-- `pipeline/profile_rwgs.py` takes hours;
-- `pipeline/harrick_coverage.py` takes under a minute on six processes.
+### Rerunning a pipeline stage from scratch
+
+The fit scripts resume from their committed checkpoints (the `.jsonl` beside each result), so
+running `pipeline/fit_coox_levels.py` or `pipeline/fit_rwgs.py` as is reuses every stored fit
+and reruns nothing; they say so on stderr. To rerun the fits, give a new output path (or pass
+`--fresh`, which overwrites the committed checkpoint):
+
+```bash
+python pipeline/fit_coox_levels.py --procs 4 --out results/rerun/coox_levels.json
+```
+
+The figure scripts check the SHA-256 of the committed result they draw from, so a
+regenerated result is refused by default. To draw from a rerun, copy it over the committed
+file and set `TCAT_ALLOW_REPIN=1` (the mismatch becomes a warning), or update the digest in
+the figure script. Then rebuild the notebook that reads it.
+
+Approximate costs, from the CPU time each result file records:
+
+| Script | Cost |
+|---|---|
+| `pipeline/harrick_coverage.py` | under a minute on six processes |
+| `pipeline/fit_coox_levels.py` (Table 5) | about 1.8 CPU-hours; 60–70 min on 4 cores |
+| `pipeline/fit_rwgs.py` (Table 6) | about 4 CPU-hours |
+| `pipeline/polish_rwgs_profile.py`, `pipeline/converge_rwgs_lower.py` | tens of CPU-hours each |
+| `pipeline/profile_rwgs.py` (Fig. 4b) | about 225 CPU-hours (days on 8 cores) |
+
+The other scripts take minutes or less.
+
+**Reproducibility across machines.** Rerunning the multistart fits on another machine can
+move individual starts along the flat directions of the objective (most visibly the R3
+barrier in the gas-only fits), because a start may stop on scipy's step-size or
+objective-change test before the gradient test. Each fit records its stop criterion in
+`stop`. Fits that never leave their start or do not fit the data are not counted as `ok`.
 
 ### Paper tools
 

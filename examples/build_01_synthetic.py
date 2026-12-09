@@ -368,6 +368,18 @@ Image(str(out / "rwgs_capacity_comparison_tcat.png"))
 """)
 
 nb.md("""
+## SI Fig. S2 (RWGS data)
+
+The paper's SI figure is the regenerated (equal-inventory) panel alone, drawn by the same
+script with `single=True` (on the command line, `--single`).
+""")
+
+nb.code("""
+FR.plot(archive, fixed, out / "rwgs_data_tcat.pdf", out / "rwgs_data_tcat.png", single=True)
+Image(str(out / "rwgs_data_tcat.png"))
+""")
+
+nb.md("""
 ## Claims
 
 Every number above that the paper prints is registered here and written to

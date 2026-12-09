@@ -13,7 +13,7 @@ from pathlib import Path
 import matplotlib
 
 matplotlib.use("Agg")
-from figure_style import WIDTH, apply_style
+from figure_style import WIDTH, apply_style, check_pin
 import matplotlib.pyplot as plt
 from matplotlib.ticker import NullFormatter
 import numpy as np
@@ -24,8 +24,7 @@ SHA256 = "7ce7b1eff896117099bac6c5337218fab33a4b848c8be76dd409142ace6c342d"
 
 def read(campaign):
     raw = (Path(campaign) / INPUT).read_bytes()
-    if hashlib.sha256(raw).hexdigest() != SHA256:
-        raise ValueError(f"Unexpected digest for {INPUT}")
+    check_pin(raw, SHA256, INPUT)
     return json.loads(raw)
 
 

@@ -2,6 +2,10 @@
 
     python pipeline/export_paper_numbers.py          # write
     python pipeline/export_paper_numbers.py --check  # fail if the .tex on disk is stale
+
+A notebook that fails a claim leaves its previous results/paper_numbers/<notebook>.json in
+place, so --check (and the export itself) also refuses when any examples/<nb>.failed.ipynb
+is newer than examples/<nb>.ipynb: that notebook's numbers are not from its latest build.
 """
 import json
 import sys
@@ -10,6 +14,16 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / "results" / "paper_numbers"
 DST = ROOT / "paper" / "paper_numbers.tex"
+
+
+def failed_builds() -> list[str]:
+    """Notebooks whose most recent build failed (a .failed.ipynb newer than the notebook)."""
+    out = []
+    for broken in sorted((ROOT / "examples").glob("*.failed.ipynb")):
+        good = broken.with_name(broken.name.replace(".failed.ipynb", ".ipynb"))
+        if not good.exists() or broken.stat().st_mtime > good.stat().st_mtime:
+            out.append(broken.name)
+    return out
 
 
 def render() -> str:
@@ -30,6 +44,10 @@ def render() -> str:
 
 
 if __name__ == "__main__":
+    bad = failed_builds()
+    if bad:
+        raise SystemExit("the latest build of these notebooks failed, so their numbers may be stale: "
+                         + ", ".join(bad) + ". Fix and rebuild them (or delete the .failed.ipynb).")
     text = render()
     if "--check" in sys.argv:
         if not DST.exists() or DST.read_text() != text:

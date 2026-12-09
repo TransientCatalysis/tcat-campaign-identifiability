@@ -17,7 +17,7 @@ from pathlib import Path
 import matplotlib
 
 matplotlib.use("Agg")
-from figure_style import WIDTH, apply_style
+from figure_style import WIDTH, apply_style, check_pin
 import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
 from matplotlib.ticker import NullLocator
@@ -42,8 +42,8 @@ RUST = "#ad582d"
 
 def read(campaign, name):
     raw = (campaign / name).read_bytes()
-    if INPUTS[name] != "PIN_AFTER_CONVERGE" and hashlib.sha256(raw).hexdigest() != INPUTS[name]:
-        raise ValueError(f"Unexpected digest for {name}")
+    if INPUTS[name] != "PIN_AFTER_CONVERGE":
+        check_pin(raw, INPUTS[name], name)
     return json.loads(raw)
 
 

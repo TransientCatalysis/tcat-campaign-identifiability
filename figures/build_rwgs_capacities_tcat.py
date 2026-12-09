@@ -17,7 +17,7 @@ from pathlib import Path
 import matplotlib
 
 matplotlib.use("Agg")
-from figure_style import WIDTH, apply_style  # noqa: E402
+from figure_style import WIDTH, apply_style, check_pin  # noqa: E402
 import matplotlib.pyplot as plt  # noqa: E402
 from matplotlib.lines import Line2D  # noqa: E402
 from matplotlib.ticker import FixedLocator, NullFormatter  # noqa: E402
@@ -38,8 +38,7 @@ def load(campaign):
     out = []
     for rel, digest in SOURCES.items():
         raw = (Path(campaign) / rel).read_bytes()
-        if hashlib.sha256(raw).hexdigest() != digest:
-            raise ValueError(f"{rel} does not match its pinned SHA-256")
+        check_pin(raw, digest, rel)
         out.append(json.loads(raw))
     return out
 
