@@ -77,6 +77,7 @@ Approximate costs, from the CPU time each result file records:
 | `pipeline/fit_coox_levels.py` (Table 5) | about 1.8 CPU-hours; 60–70 min on 4 cores |
 | `pipeline/fit_rwgs.py` (Table 6) | about 4 CPU-hours |
 | `pipeline/polish_rwgs_profile.py`, `pipeline/converge_rwgs_lower.py` | tens of CPU-hours each |
+| `pipeline/refine_coox_crossings.py` (R3 upper limits, Sec. 3.3) | about 10 CPU-hours; ~80 min on 8 cores (`--summarize` recomputes the crossings from the stored points in seconds) |
 | `pipeline/profile_rwgs.py` (Fig. 4b) | about 225 CPU-hours (days on 8 cores) |
 
 The other scripts take minutes or less.
