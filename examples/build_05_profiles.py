@@ -103,10 +103,20 @@ assert abs(live["obj"] - stored) < 1e-6 * max(1.0, abs(stored))
 nb.code("""
 l3_flat = max(float(np.ptp(co["profiles"][k]["obj"])) for k in ("L3_squared", "L3_censored"))
 P.number("pnCoLThreeMaxDelta", l3_flat, 0.0, 0.1, "{:.2f}", "L3 profiles: max rise over the grid")
-P.number("pnCoUpperSquared", co["profiles"]["L4_squared"]["ci95"]["hi"], 0.8475, 0.8485, "{:.3f}",
-         "L4 squared-residual upper crossing (eV)")
-P.number("pnCoUpperCensored", co["profiles"]["L4_censored"]["ci95"]["hi"], 0.8365, 0.8375, "{:.3f}",
-         "L4 censored upper crossing (eV)")
+P.claim("L4 squared: grid-interpolated upper crossing (eV)", co["profiles"]["L4_squared"]["ci95"]["hi"], 0.8475, 0.8485)
+P.claim("L4 censored: grid-interpolated upper crossing (eV)", co["profiles"]["L4_censored"]["ci95"]["hi"], 0.8365, 0.8375)
+# The grid is 0.029 eV wide and the profile curves upward at the crossing, so straight-line
+# interpolation between grid points lands early. pipeline/refine_coox_crossings.py recomputes the
+# profile every 0.001 eV across the bracketing interval (and around the minimum); the paper prints
+# the refined crossings.
+ref = json.loads((ROOT / "results" / "coox_profile_refined_v3.json").read_text())["profiles"]
+for name in ("L4_squared", "L4_censored"):
+    print(f"{name}: grid crossing {ref[name]['coarse_hi']:.4f} eV, refined {ref[name]['hi']:.4f} eV; "
+          f"failed R2 refits near the minimum (excluded): {ref[name]['failed_refits']}")
+P.number("pnCoUpperSquared", ref["L4_squared"]["hi"], 0.8515, 0.8535, "{:.3f}",
+         "L4 squared-residual upper crossing, refined to 0.001 eV (eV)")
+P.number("pnCoUpperCensored", ref["L4_censored"]["hi"], 0.8375, 0.8395, "{:.3f}",
+         "L4 censored upper crossing, refined to 0.001 eV (eV)")
 P.claim("L4 squared: no lower crossing", co["profiles"]["L4_squared"]["ci95"]["lo"] is None, 1, 1)
 P.claim("L4 censored: no lower crossing", co["profiles"]["L4_censored"]["ci95"]["lo"] is None, 1, 1)
 """)
