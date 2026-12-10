@@ -1,0 +1,5 @@
+3
+Lattice="21.5 0.0 0.0 0.0 20.75 0.0 0.0 0.0 20.0" Properties=species:S:1:pos:R:3:initial_magmoms:R:1:fixed:L:1:forces:R:3 energy_definition="energy = final stored energy of sim_2.traj (raw QE energy plus the stored Hookean spring energy, springs as archived); equals the campaign value" energy_raw_qe=-599.0477209522758 spring_energy_stored=0.0 forces_definition="forces = raw QE forces (no FixAtoms or Hookean adjustment)" energy_source="last frame of sim_2.traj" run_folder=gas__H2O_g energy=-599.0477209522758 pbc="F F F"
+H       11.51732591      10.05455844      10.00000000       0.01000000  F      -0.00284611       0.00124947       0.00000000
+H        9.98267047      10.05455752      10.00000000       0.00000000  F       0.00320419       0.00152828       0.00000000
+O       10.75000362      10.65162791      10.00000000       0.00000000  F      -0.00035809      -0.00277775       0.00000000
