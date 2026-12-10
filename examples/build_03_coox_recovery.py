@@ -154,7 +154,8 @@ chi2_live, obj_live = float(np.sum(res[:n] ** 2)), float(np.sum(res ** 2))
 print(f"chi2 live {chi2_live:.10f}  stored {rec['chi2']:.10f}   (N = {n})")
 print(f"objective live {obj_live:.10f}  stored {rec['objective']:.10f}")
 assert n == rec["n_points"] == 81
-assert abs(chi2_live - rec["chi2"]) < 1e-8 and abs(obj_live - rec["objective"]) < 1e-8
+# relative 1e-9: the recomputation agrees to ~1e-10 across platforms (macOS vs Linux CI)
+assert abs(chi2_live - rec["chi2"]) < 1e-9 * abs(rec["chi2"]) and abs(obj_live - rec["objective"]) < 1e-9 * abs(rec["objective"])
 """)
 
 nb.md(r"""
@@ -375,7 +376,7 @@ modes = next(o for o in coarse["results"] if o["mode"] == "known_gain")["minima"
 S = [np.asarray(ctx[1].switch(np.array(m["lnA"]), np.array(m["Ea"]))["S"]) for m in modes]
 for m in modes:   # the stored penalised NLL is reproduced at each polished mode
     r = F8.residuals(np.r_[m["lnA"], m["Ea"]], "known_gain", *ctx)
-    assert abs(0.5 * float(np.sum(r ** 2)) - m["pen_nll"]) < 1e-8
+    assert abs(0.5 * float(np.sum(r ** 2)) - m["pen_nll"]) < 1e-9 * max(1.0, abs(m["pen_nll"]))
 S_lo, S_hi = S if modes[0]["Ea"][2] < modes[1]["Ea"][2] else S[::-1]
 gain = float(np.sum(S_lo * S_hi) / np.sum(S_hi * S_hi))
 raw, scaled = (float(np.max(np.abs(g * S_hi - S_lo)) / ctx[1].SIG) for g in (1.0, gain))
