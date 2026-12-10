@@ -100,7 +100,7 @@ objective-change test before the gradient test. Each fit records its stop criter
 
 | Path | Contents |
 |---|---|
-| `frozen/` | Fixed inputs with `SHA256SUMS`: generating parameters, standardized noise draws, input energies, CIRCX reference outputs |
+| `frozen/` | Fixed inputs with `SHA256SUMS`: generating parameters, standardized noise draws, input energies, the 46 DFT structures behind the (211) energies (`frozen/dft_211/`), CIRCX reference outputs |
 | `specs/` | Model specs: CO oxidation (one site type) and RWGS (two site types, `mechanism.site_pairs`) |
 | `src/tcat_ident/` | Forward models on tcat-kinetics: CO oxidation (PFR, flow cell), RWGS (two-site rates from tcat-kinetics; steady-state surface and PFR solved here), the isotope switch |
 | `pipeline/` | Data generation, fits, profiles, design and coverage studies, paper tools |
