@@ -118,7 +118,8 @@ records where they differed and why.
 ## License and citation
 
 The code is MIT-licensed ([`LICENSE`](LICENSE)), and the data and documentation are CC BY 4.0.
-One exception: `frozen/energies/catmap_tutorial2_energies.json` is taken from CatMAP and
-stays under CatMAP's GPL-3.0.
+`frozen/energies/catmap_tutorial2_energies.json` transcribes energies from the CatMAP tutorial
+(GPL-3.0); it is distributed under the campaign's data license, with the CatMAP source and each
+row's literature reference kept for attribution (see `frozen/energies/README.md`).
 
 Please cite the paper and this repository ([`CITATION.cff`](CITATION.cff)).
