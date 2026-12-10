@@ -2,7 +2,8 @@ cff-version: 1.2.0
 message: "If you use this repository, please cite the paper and the repository as below."
 title: "tcat-campaign-identifiability: reproduction campaign for 'Parameter identifiability in inverse microkinetic modeling: a synthetic multimodal benchmark'"
 type: software
-version: 0.1.0
+version: 1.0.0
+date-released: "2026-12-10"
 license: MIT
 repository-code: "https://github.com/TransientCatalysis/tcat-campaign-identifiability"
 keywords:
