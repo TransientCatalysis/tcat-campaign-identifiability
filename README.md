@@ -1,7 +1,8 @@
 # tcat-campaign-identifiability
 
 Reproduction campaign for Gusmão, Yu & Medford, *Parameter identifiability in inverse
-microkinetic modeling: a synthetic multimodal benchmark*.
+microkinetic modeling: a synthetic multimodal benchmark*, arXiv:2612.17205 (2026),
+<https://arxiv.org/abs/2612.17205>. This release: v1.0.0, [doi:10.5281/zenodo.25062512](https://doi.org/10.5281/zenodo.25062512).
 
 It covers two synthetic systems with known kinetics:
 - CO oxidation on Pt (three steps);
