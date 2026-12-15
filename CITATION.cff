@@ -33,6 +33,13 @@ preferred-citation:
     - family-names: Medford
       given-names: A. J.
   status: preprint
+  year: 2026
+  doi: 10.48550/arXiv.2612.17205
+  url: "https://arxiv.org/abs/2612.17205"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.17205"
+      description: arXiv identifier
 references:
   - type: software
     title: "circx: Coupled Integration, Reduction, and Constraints in JAX"
